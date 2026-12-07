@@ -1,0 +1,1259 @@
+{
+  "packages": {
+    "PaperLib": {
+      "repository": "google-deepmind/formal-papers",
+      "revision": "91adefe6461210c45db016e24d90cbff62062886"
+    },
+    "TauCeti": {
+      "repository": "TauCetiProject/TauCeti",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0"
+    },
+    "mathlib": {
+      "repository": "leanprover-community/mathlib4",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+    },
+    "FormalPapers2024": {
+      "repository": "google-deepmind/formal-papers-2024",
+      "revision": "7ac9384a9a56002eb1a53b3216141703622ce0bc"
+    }
+  },
+  "roots": [
+    "PaperLib.Computability.AlgorithmicRandomness.RealRandomness",
+    "PaperLib.Computability.AlgorithmicRandomness.Relativized.VanLambalgen",
+    "PaperLib.Computability.BushyTree.Dnc",
+    "PaperLib.Computability.ComputableAnalysis.EffectiveEncoding",
+    "PaperLib.Computability.ComputableAnalysis.ElementaryFunctions",
+    "PaperLib.Computability.ComputableAnalysis.Trigonometric",
+    "PaperLib.Computability.TuringDegree.SingleOracle.Enumeration",
+    "PaperLib.Logic.ReverseMathematics.WeakArithmeticPrinciples",
+    "PaperLib.Logic.ReverseMathematics.WeakSubsystemEquiv",
+    "Papers.arxiv_2402_08247.LeftmostRandomness",
+    "TauCeti.Computability.SingleOracle.Recursion"
+  ],
+  "imports": {
+    "PaperLib.Computability.AlgorithmicRandomness.RealRandomness": [
+      "Mathlib.NumberTheory.Real.Irrational",
+      "PaperLib.Computability.AlgorithmicRandomness.UniversalTest",
+      "PaperLib.Computability.ComputableAnalysis.EffectiveEncoding",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+      "TauCeti.Computability.RE"
+    ],
+    "PaperLib.Computability.AlgorithmicRandomness.Relativized.VanLambalgen": [
+      "PaperLib.Computability.AlgorithmicRandomness.Relativized.Basic",
+      "PaperLib.Computability.TuringDegree.SingleOracle.Use.Basic",
+      "Mathlib.Data.Nat.Nth",
+      "Mathlib.MeasureTheory.Measure.Prod",
+      "TauCeti.Computability.Join",
+      "PaperLib.Computability.TuringDegree.SingleOracle.Use.Compactness",
+      "TauCeti.Computability.Enumeration.Domain",
+      "TauCeti.Computability.RE",
+      "TauCeti.Computability.RecursiveIn",
+      "TauCeti.Computability.SingleOracle.Primrec"
+    ],
+    "PaperLib.Computability.BushyTree.Dnc": [
+      "PaperLib.Computability.BushyTree.Basic",
+      "PaperLib.Computability.BushyTree.OraclePrefix",
+      "TauCeti.Computability.SingleOracle.Relative",
+      "TauCeti.Computability.SingleOracle.Code"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.EffectiveEncoding": [
+      "Mathlib.Algebra.Order.Field.Rat",
+      "Mathlib.Computability.RE",
+      "Mathlib.Data.Rat.Denumerable",
+      "Mathlib.Topology.Constructions",
+      "PaperLib.Computability.Primrec.Arithmetic",
+      "Mathlib.Topology.Compactness.Compact",
+      "TauCeti.Computability.Enumeration.Serialization",
+      "TauCeti.Computability.Primrec.FiniteSet",
+      "TauCeti.Computability.Simple.Post",
+      "Mathlib.Basic.Denumerable"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.ElementaryFunctions": [
+      "PaperLib.Computability.ComputableAnalysis.CauchyReal",
+      "PaperLib.Computability.ComputableAnalysis.OracleReal",
+      "PaperLib.Computability.Primrec.Arithmetic",
+      "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.Trigonometric": [
+      "PaperLib.Computability.ComputableAnalysis.ComputableReal",
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+      "Mathlib.NumberTheory.Real.Irrational",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Analysis.Real.Pi.Irrational",
+      "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+      "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+      "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+      "Mathlib.Topology.Algebra.InfiniteSum.Real"
+    ],
+    "PaperLib.Computability.TuringDegree.SingleOracle.Enumeration": [
+      "TauCeti.Computability.Enumeration.Stage",
+      "TauCeti.Computability.Hierarchy.Basic",
+      "TauCeti.Computability.Jump.Basic",
+      "TauCeti.Computability.SingleOracle.Stage",
+      "TauCeti.Computability.Hierarchy.One",
+      "TauCeti.Computability.SingleOracle.Recursion",
+      "TauCeti.Computability.SingleOracle.Relative"
+    ],
+    "PaperLib.Logic.ReverseMathematics.WeakArithmeticPrinciples": [
+      "PaperLib.Logic.ReverseMathematics.ArithmeticalComprehension",
+      "PaperLib.Logic.ReverseMathematics.ElementaryCut",
+      "TauCeti.Computability.Hierarchy.One"
+    ],
+    "PaperLib.Logic.ReverseMathematics.WeakSubsystemEquiv": [
+      "PaperLib.Logic.ReverseMathematics.ElementaryCut"
+    ],
+    "Papers.arxiv_2402_08247.LeftmostRandomness": [
+      "Papers.arxiv_2402_08247.RandomnessHierarchy",
+      "TauCeti.Computability.SingleOracle.Code",
+      "Mathlib.Topology.Algebra.InfiniteSum.Real"
+    ],
+    "TauCeti.Computability.SingleOracle.Recursion": [
+      "TauCeti.Computability.SingleOracle.Universal",
+      "TauCeti.Data.PFun.Basic"
+    ],
+    "PaperLib.Computability.AlgorithmicRandomness.Relativized.Basic": [
+      "PaperLib.Computability.AlgorithmicRandomness.Basic",
+      "PaperLib.Computability.AlgorithmicRandomness.Schnorr",
+      "PaperLib.Computability.AlgorithmicRandomness.UniversalTest",
+      "PaperLib.Computability.Simple.Hypersimple",
+      "PaperLib.Computability.TuringDegree.SingleOracle.Enumeration",
+      "TauCeti.Computability.RE",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "PaperLib.Computability.AlgorithmicRandomness.UniversalTest": [
+      "PaperLib.Computability.AlgorithmicRandomness.Basic",
+      "PaperLib.Computability.KolmogorovComplexity.PrefixMachine",
+      "TauCeti.Computability.Enumeration.Domain",
+      "TauCeti.Computability.Primrec.Bitwise",
+      "TauCeti.Computability.RE"
+    ],
+    "PaperLib.Computability.BushyTree.Basic": [
+      "Mathlib.Data.Set.Card",
+      "Mathlib.Data.Finset.Max",
+      "Mathlib.Data.Set.Finite.Lattice"
+    ],
+    "PaperLib.Computability.BushyTree.OraclePrefix": [
+      "PaperLib.Computability.TuringDegree.SingleOracle.Enumeration",
+      "PaperLib.Logic.ReverseMathematics.TuringIdeal",
+      "PaperLib.Computability.TuringDegree.SingleOracle.Use.Basic",
+      "TauCeti.Computability.SingleOracle.Code"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.CauchyReal": [
+      "PaperLib.Computability.ComputableAnalysis.Continuity",
+      "PaperLib.Computability.ComputableAnalysis.EffectiveEncoding",
+      "Mathlib.Computability.Reduce",
+      "Mathlib.Data.List.GetD",
+      "TauCeti.Computability.RE"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.ComputableReal": [
+      "PaperLib.Computability.ComputableAnalysis.ComputableRat",
+      "Mathlib.Algebra.Field.Subfield.Defs",
+      "Mathlib.Analysis.Real.Sqrt",
+      "Mathlib.Topology.MetricSpace.Basic",
+      "Mathlib.Analysis.SpecificLimits.Basic",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Tactic.Ring"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.OracleReal": [
+      "PaperLib.Computability.ComputableAnalysis.CauchyReal",
+      "PaperLib.Computability.TuringDegree.SingleOracle.Use.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "PaperLib.Computability.Primrec.Arithmetic",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+      "Mathlib.Data.List.GetD",
+      "TauCeti.Computability.SingleOracle.Primrec"
+    ],
+    "PaperLib.Computability.Primrec.Arithmetic": [
+      "Mathlib.Computability.Primrec.Basic",
+      "Mathlib.Logic.Godel.GodelBetaFunction",
+      "Mathlib.NumberTheory.PrimeCounting",
+      "TauCeti.Computability.Primrec.List",
+      "Mathlib.Logic.Godel.GodelBetaFunction"
+    ],
+    "PaperLib.Computability.TuringDegree.SingleOracle.Use.Basic": [
+      "TauCeti.Computability.SingleOracle.Evaln",
+      "TauCeti.Computability.TuringDegree",
+      "TauCeti.Computability.RecursiveIn",
+      "TauCeti.Computability.SingleOracle.Primrec",
+      "TauCeti.Data.PFun.Basic"
+    ],
+    "PaperLib.Computability.TuringDegree.SingleOracle.Use.Compactness": [
+      "PaperLib.Computability.TuringDegree.SingleOracle.Use.Basic",
+      "Mathlib.Combinatorics.Colex",
+      "Mathlib.Topology.Constructions",
+      "Mathlib.Topology.Compactness.Compact"
+    ],
+    "PaperLib.Logic.ReverseMathematics.ArithmeticalComprehension": [
+      "PaperLib.Logic.ReverseMathematics.ArithmeticalFormula",
+      "PaperLib.Logic.ReverseMathematics.TuringIdeal",
+      "Mathlib.Data.List.GetD",
+      "Mathlib.Tactic.FinCases"
+    ],
+    "PaperLib.Logic.ReverseMathematics.ElementaryCut": [
+      "PaperLib.Computability.Primrec.KalmarElementary",
+      "PaperLib.Logic.ReverseMathematics.WeakArithmetic",
+      "Mathlib.Data.Fin.VecNotation",
+      "Mathlib.Order.Filter.Germ.Basic",
+      "Mathlib.Order.Filter.Ultrafilter.Basic",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Data.Finset.Max",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "Papers.arxiv_2402_08247.RandomnessHierarchy": [
+      "Papers.arxiv_2402_08247.ArithmeticalHierarchy",
+      "TauCeti.Computability.Hierarchy.Closure",
+      "TauCeti.Computability.Primrec.Bitwise"
+    ],
+    "TauCeti.Computability.Enumeration.Domain": [
+      "Mathlib.Computability.RE"
+    ],
+    "TauCeti.Computability.Enumeration.Serialization": [
+      "TauCeti.Computability.Enumeration.Code",
+      "TauCeti.Computability.Enumeration.Domain",
+      "TauCeti.Computability.Primrec.FiniteSet"
+    ],
+    "TauCeti.Computability.Enumeration.Stage": [
+      "Mathlib.Data.Finset.Basic",
+      "Mathlib.Order.Monotone.Defs",
+      "Mathlib.Data.Nat.Order.Lemmas",
+      "Mathlib.Data.Set.Finite.Lattice",
+      "Mathlib.Data.Set.Lattice.Indexed",
+      "Mathlib.Data.Set.Lattice.Order"
+    ],
+    "TauCeti.Computability.Hierarchy.Basic": [
+      "TauCeti.Computability.RecursiveIn",
+      "TauCeti.Computability.TuringDegree"
+    ],
+    "TauCeti.Computability.Hierarchy.One": [
+      "TauCeti.Computability.Hierarchy.Basic",
+      "TauCeti.Computability.Jump.Basic",
+      "TauCeti.Computability.SingleOracle.Relative"
+    ],
+    "TauCeti.Computability.Join": [
+      "TauCeti.Computability.TuringDegree",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "TauCeti.Computability.Jump.Basic": [
+      "TauCeti.Computability.SingleOracle.Code",
+      "TauCeti.Computability.SingleOracle.Universal",
+      "TauCeti.Computability.RecursiveIn",
+      "TauCeti.Computability.TuringDegree"
+    ],
+    "TauCeti.Computability.Primrec.FiniteSet": [
+      "TauCeti.Computability.Primrec.Bitwise",
+      "Mathlib.Algebra.Notation.Indicator"
+    ],
+    "TauCeti.Computability.RE": [
+      "Mathlib.Computability.RE",
+      "TauCeti.Computability.Primrec.FiniteSet"
+    ],
+    "TauCeti.Computability.RecursiveIn": [
+      "Mathlib.Computability.RecursiveIn"
+    ],
+    "TauCeti.Computability.Simple.Post": [
+      "TauCeti.Computability.Simple.Basic",
+      "Mathlib.Data.Set.Card",
+      "TauCeti.Data.Set.Card",
+      "Mathlib.Order.Interval.Finset.Nat"
+    ],
+    "TauCeti.Computability.SingleOracle.Code": [
+      "Mathlib.Computability.PartrecCode",
+      "Mathlib.Computability.TuringDegree",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "TauCeti.Computability.SingleOracle.Primrec": [
+      "TauCeti.Computability.SingleOracle.Evaln",
+      "TauCeti.Computability.Primrec.FiniteSet"
+    ],
+    "TauCeti.Computability.SingleOracle.Relative": [
+      "TauCeti.Computability.SingleOracle.Primrec",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "TauCeti.Computability.SingleOracle.Stage": [
+      "TauCeti.Computability.SingleOracle.Primrec"
+    ],
+    "TauCeti.Computability.SingleOracle.Universal": [
+      "TauCeti.Computability.SingleOracle.Primrec",
+      "TauCeti.Data.PFun.Basic"
+    ],
+    "TauCeti.Data.PFun.Basic": [
+      "Mathlib.Data.PFun"
+    ],
+    "PaperLib.Computability.AlgorithmicRandomness.Basic": [
+      "PaperLib.Computability.ComputableAnalysis.WordMachine",
+      "PaperLib.Computability.KolmogorovComplexity.PrefixCode",
+      "Mathlib.Computability.RE",
+      "Mathlib.Probability.Distributions.Bernoulli",
+      "Mathlib.Probability.ProductMeasure",
+      "PaperLib.Computability.KolmogorovComplexity.PrefixMachine"
+    ],
+    "PaperLib.Computability.AlgorithmicRandomness.Schnorr": [
+      "PaperLib.Computability.AlgorithmicRandomness.Basic",
+      "PaperLib.Computability.KolmogorovComplexity.Invariance",
+      "PaperLib.Computability.AlgorithmicRandomness.KraftChaitin",
+      "PaperLib.Computability.AlgorithmicRandomness.UniversalTest",
+      "PaperLib.Computability.KolmogorovComplexity.Kraft",
+      "PaperLib.Computability.KolmogorovComplexity.UpperBound",
+      "TauCeti.Computability.RE"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.ComputableRat": [
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+      "Mathlib.Algebra.Order.Field.Rat",
+      "Mathlib.Computability.Partrec",
+      "Mathlib.Data.Nat.Sqrt",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.Continuity": [
+      "PaperLib.Computability.ComputableAnalysis.RepresentedSpace",
+      "PaperLib.Computability.Weihrauch.Admissibility"
+    ],
+    "PaperLib.Computability.KolmogorovComplexity.PrefixMachine": [
+      "Mathlib.Computability.PartrecCode",
+      "Mathlib.InformationTheory.Coding.PrefixFree",
+      "Mathlib.Computability.Halting"
+    ],
+    "PaperLib.Computability.Primrec.KalmarElementary": [
+      "PaperLib.Computability.Primrec.Grzegorczyk"
+    ],
+    "PaperLib.Computability.Simple.Hypersimple": [
+      "PaperLib.Computability.Simple.Permitting",
+      "Mathlib.Combinatorics.Colex",
+      "TauCeti.Computability.Simple.Post",
+      "PaperLib.Computability.Simple.EffectiveSimple",
+      "TauCeti.Computability.RE"
+    ],
+    "PaperLib.Logic.ReverseMathematics.ArithmeticalFormula": [
+      "PaperLib.Logic.ReverseMathematics.Defs",
+      "PaperLib.SetTheory.Ordinal.KleeneBrouwer.Basic",
+      "PaperLib.SetTheory.Ordinal.KleeneBrouwer.WellFounded",
+      "TauCeti.Computability.TuringDegree",
+      "Mathlib.Tactic.FinCases"
+    ],
+    "PaperLib.Logic.ReverseMathematics.TuringIdeal": [
+      "TauCeti.Computability.Jump.Basic",
+      "PaperLib.Computability.TuringDegree.Basic",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "PaperLib.Logic.ReverseMathematics.WeakArithmetic": [
+      "PaperLib.Logic.ReverseMathematics.WeakArithmeticCoding",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "Papers.arxiv_2402_08247.ArithmeticalHierarchy": [
+      "PaperLib.Computability.AlgorithmicRandomness.UniversalTest",
+      "Papers.arxiv_2402_08247.Defs",
+      "TauCeti.Computability.Hierarchy.One",
+      "TauCeti.Computability.Hierarchy.Closure"
+    ],
+    "TauCeti.Computability.Enumeration.Code": [
+      "Mathlib.Combinatorics.Colex",
+      "Mathlib.Computability.RE",
+      "TauCeti.Computability.Enumeration.Stage",
+      "TauCeti.Computability.Primrec.FiniteSet"
+    ],
+    "TauCeti.Computability.Hierarchy.Closure": [
+      "TauCeti.Computability.Hierarchy.Basic"
+    ],
+    "TauCeti.Computability.Primrec.Bitwise": [
+      "Mathlib.Computability.Primrec.List",
+      "TauCeti.Data.Nat.BitIndices",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "TauCeti.Computability.Primrec.List": [
+      "Mathlib.Computability.Primrec.List",
+      "Mathlib.Data.List.Rotate",
+      "Mathlib.Data.List.Sections"
+    ],
+    "TauCeti.Computability.Simple.Basic": [
+      "TauCeti.Computability.Enumeration.Domain"
+    ],
+    "TauCeti.Computability.SingleOracle.Evaln": [
+      "TauCeti.Computability.SingleOracle.Code",
+      "Mathlib.Algebra.Notation.Indicator"
+    ],
+    "TauCeti.Computability.TuringDegree": [
+      "Mathlib.Algebra.Group.Indicator",
+      "Mathlib.Computability.Reduce",
+      "Mathlib.Computability.TuringDegree",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "TauCeti.Data.Set.Card": [
+      "Mathlib.Data.Set.Card",
+      "TauCeti.Data.Set.Prod",
+      "TauCeti.Logic.Function.Fiber",
+      "Mathlib.Data.Set.Card.Arithmetic",
+      "Mathlib.Data.Set.Finite.Lattice",
+      "Mathlib.Order.Interval.Finset.Fin",
+      "Mathlib.Order.Interval.Finset.Nat"
+    ],
+    "PaperLib.Computability.AlgorithmicRandomness.KraftChaitin": [
+      "PaperLib.Computability.KolmogorovComplexity.Invariance",
+      "Mathlib.Computability.RE"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.RepresentedSpace": [
+      "PaperLib.Computability.ComputableAnalysis.WordMachine",
+      "PaperLib.Computability.Weihrauch.Representation"
+    ],
+    "PaperLib.Computability.ComputableAnalysis.WordMachine": [
+      "Mathlib.Computability.Partrec",
+      "TauCeti.Topology.Instances.CantorSpace",
+      "Mathlib.Computability.Halting"
+    ],
+    "PaperLib.Computability.KolmogorovComplexity.Invariance": [
+      "PaperLib.Computability.KolmogorovComplexity.PrefixCode",
+      "PaperLib.Computability.KolmogorovComplexity.PrefixMachine"
+    ],
+    "PaperLib.Computability.KolmogorovComplexity.Kraft": [
+      "PaperLib.Computability.KolmogorovComplexity.Invariance"
+    ],
+    "PaperLib.Computability.KolmogorovComplexity.PrefixCode": [
+      "Mathlib.Computability.Partrec",
+      "Mathlib.InformationTheory.Coding.PrefixFree",
+      "Mathlib.Topology.Algebra.InfiniteSum.ENNReal",
+      "Mathlib.InformationTheory.Coding.Kraft"
+    ],
+    "PaperLib.Computability.KolmogorovComplexity.UpperBound": [
+      "PaperLib.Computability.KolmogorovComplexity.Invariance"
+    ],
+    "PaperLib.Computability.Primrec.Grzegorczyk": [
+      "PaperLib.Computability.Primrec.Arithmetic",
+      "Mathlib.Computability.Primrec.List"
+    ],
+    "PaperLib.Computability.Simple.EffectiveSimple": [
+      "PaperLib.Computability.Halting.Completeness",
+      "TauCeti.Computability.Join",
+      "TauCeti.Computability.Simple.Lowness",
+      "TauCeti.Computability.Simple.Post",
+      "Mathlib.Data.Set.Finite.Lattice",
+      "TauCeti.Computability.RE",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "PaperLib.Computability.Simple.Permitting": [
+      "PaperLib.Computability.TuringDegree.SingleOracle.Use.Basic",
+      "PaperLib.Computability.TuringDegree.SingleOracle.Use.Compactness",
+      "Mathlib.Data.Nat.Nth",
+      "TauCeti.Computability.Enumeration.Code",
+      "TauCeti.Computability.Primrec.FiniteSet",
+      "TauCeti.Computability.RE",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "PaperLib.Computability.TuringDegree.Basic": [
+      "PaperLib.Computability.Halting.Completeness",
+      "Mathlib.Data.Set.Countable",
+      "TauCeti.Computability.Join",
+      "TauCeti.Computability.Jump.Iterate",
+      "TauCeti.Computability.RecursiveIn",
+      "TauCeti.Computability.SingleOracle.Universal"
+    ],
+    "PaperLib.Computability.Weihrauch.Admissibility": [
+      "PaperLib.Computability.Weihrauch.Multifunction",
+      "PaperLib.Computability.Weihrauch.Representation"
+    ],
+    "PaperLib.Logic.ReverseMathematics.Defs": [
+      "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Topology.Instances.Real.Lemmas"
+    ],
+    "PaperLib.Logic.ReverseMathematics.WeakArithmeticCoding": [
+      "PaperLib.Logic.ReverseMathematics.SecondOrderModel",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "PaperLib.SetTheory.Ordinal.KleeneBrouwer.Basic": [
+      "Mathlib.Order.WellFoundedSet"
+    ],
+    "PaperLib.SetTheory.Ordinal.KleeneBrouwer.WellFounded": [
+      "PaperLib.SetTheory.Ordinal.KleeneBrouwer.Basic"
+    ],
+    "Papers.arxiv_2402_08247.Defs": [
+      "PaperLib.Computability.AlgorithmicRandomness.Basic",
+      "PaperLib.Computability.TuringDegree.Enumeration.HyperEnumeration"
+    ],
+    "TauCeti.Data.Nat.BitIndices": [
+      "Mathlib.Combinatorics.Colex",
+      "Mathlib.Data.Nat.BitIndices",
+      "Mathlib.Data.Nat.Bitwise"
+    ],
+    "TauCeti.Data.Set.Prod": [
+      "Mathlib.Data.Set.Prod"
+    ],
+    "TauCeti.Logic.Function.Fiber": [
+      "Mathlib.Logic.Equiv.Set"
+    ],
+    "PaperLib.Computability.Halting.Completeness": [
+      "Mathlib.Data.Set.Finite.Basic",
+      "TauCeti.Computability.Jump.Basic",
+      "Mathlib.Computability.Halting",
+      "TauCeti.Computability.Hierarchy.One",
+      "TauCeti.Computability.RE",
+      "TauCeti.Data.PFun.Basic"
+    ],
+    "PaperLib.Computability.TuringDegree.Enumeration.HyperEnumeration": [
+      "PaperLib.Computability.ComputableAnalysis.WordMachine",
+      "PaperLib.Computability.TuringDegree.Enumeration.Operator",
+      "TauCeti.Computability.Primrec.Bitwise",
+      "TauCeti.Computability.Primrec.FiniteSet",
+      "TauCeti.Computability.Primrec.List"
+    ],
+    "PaperLib.Computability.Weihrauch.Multifunction": [
+      "Mathlib.Data.PFun"
+    ],
+    "PaperLib.Computability.Weihrauch.Representation": [
+      "Mathlib.Data.PFun",
+      "Mathlib.Topology.MetricSpace.PiNat"
+    ],
+    "PaperLib.Logic.ReverseMathematics.SecondOrderModel": [
+      "Mathlib.Algebra.Order.Monoid.Canonical.Defs",
+      "Mathlib.Algebra.Order.Ring.Defs",
+      "Mathlib.Algebra.Order.Ring.Nat",
+      "Mathlib.Algebra.Order.SuccPred",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Set.Basic",
+      "Mathlib.Order.SuccPred.Nat",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "TauCeti.Computability.Jump.Iterate": [
+      "TauCeti.Computability.Jump.Low"
+    ],
+    "TauCeti.Computability.Simple.Lowness": [
+      "TauCeti.Computability.Simple.Low",
+      "TauCeti.Computability.Jump.Low",
+      "TauCeti.Computability.Approximation.Limit"
+    ],
+    "TauCeti.Topology.Instances.CantorSpace": [
+      "Mathlib.Data.Stream.Init",
+      "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+      "Mathlib.Topology.MetricSpace.PiNat",
+      "Mathlib.Topology.LocallyConstant.Basic"
+    ],
+    "PaperLib.Computability.TuringDegree.Enumeration.Operator": [
+      "PaperLib.Computability.TuringDegree.Enumeration.Basic",
+      "TauCeti.Computability.Hierarchy.One",
+      "Mathlib.Data.Set.Finite.Lattice",
+      "TauCeti.Computability.Hierarchy.Closure",
+      "TauCeti.Computability.SingleOracle.Primrec"
+    ],
+    "TauCeti.Computability.Approximation.Limit": [
+      "TauCeti.Computability.Approximation.Instability",
+      "TauCeti.Computability.Jump.Basic",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "TauCeti.Computability.Jump.Low": [
+      "TauCeti.Computability.Jump.Basic"
+    ],
+    "TauCeti.Computability.Simple.Low": [
+      "TauCeti.Computability.Simple.Restrained",
+      "TauCeti.Computability.SingleOracle.Primrec",
+      "Mathlib.Order.Filter.AtTopBot.Basic"
+    ],
+    "PaperLib.Computability.TuringDegree.Enumeration.Basic": [
+      "PaperLib.Computability.Halting.Completeness",
+      "TauCeti.Computability.Enumeration.Code",
+      "TauCeti.Computability.Enumeration.Domain",
+      "TauCeti.Computability.Primrec.FiniteSet",
+      "TauCeti.Computability.RE"
+    ],
+    "TauCeti.Computability.Approximation.Instability": [
+      "TauCeti.Computability.Approximation.Modulus",
+      "TauCeti.Computability.TuringDegree",
+      "TauCeti.Computability.RecursiveIn"
+    ],
+    "TauCeti.Computability.Simple.Restrained": [
+      "TauCeti.Computability.Simple.Basic",
+      "TauCeti.Computability.Enumeration.Code",
+      "TauCeti.Computability.Priority.Injury.Basic",
+      "Mathlib.Order.Filter.AtTopBot.Defs",
+      "TauCeti.Computability.Priority.Injury.Causes",
+      "TauCeti.Computability.Primrec.Bitwise",
+      "TauCeti.Computability.Primrec.List",
+      "TauCeti.Data.Set.Card",
+      "Mathlib.Order.Filter.AtTopBot.Basic",
+      "Mathlib.Order.Filter.Finite"
+    ],
+    "TauCeti.Computability.Approximation.Modulus": [
+      "Mathlib.Computability.Partrec",
+      "Mathlib.Order.Filter.AtTopBot.Basic",
+      "Mathlib.Order.PartialSups",
+      "Mathlib.Order.Filter.Finite"
+    ],
+    "TauCeti.Computability.Priority.Injury.Basic": [
+      "TauCeti.Computability.Enumeration.Stage",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.Data.Set.Finite.Lattice",
+      "Mathlib.Order.Interval.Finset.Nat"
+    ],
+    "TauCeti.Computability.Priority.Injury.Causes": [
+      "TauCeti.Computability.Priority.Injury.Basic",
+      "TauCeti.Data.Set.Card"
+    ]
+  },
+  "mathlib_roots": [
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.Field.Subfield.Defs",
+    "Mathlib.Algebra.Group.Indicator",
+    "Mathlib.Algebra.Notation.Indicator",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Field.Rat",
+    "Mathlib.Algebra.Order.Monoid.Canonical.Defs",
+    "Mathlib.Algebra.Order.Ring.Defs",
+    "Mathlib.Algebra.Order.Ring.Nat",
+    "Mathlib.Algebra.Order.SuccPred",
+    "Mathlib.Analysis.Complex.ExponentialBounds",
+    "Mathlib.Analysis.Fourier.AddCircle",
+    "Mathlib.Analysis.Real.Pi.Irrational",
+    "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Basic.Denumerable",
+    "Mathlib.Combinatorics.Colex",
+    "Mathlib.Computability.Halting",
+    "Mathlib.Computability.Partrec",
+    "Mathlib.Computability.PartrecCode",
+    "Mathlib.Computability.Primrec.Basic",
+    "Mathlib.Computability.Primrec.List",
+    "Mathlib.Computability.RE",
+    "Mathlib.Computability.RecursiveIn",
+    "Mathlib.Computability.Reduce",
+    "Mathlib.Computability.TuringDegree",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Finset.Basic",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.Data.List.GetD",
+    "Mathlib.Data.List.Rotate",
+    "Mathlib.Data.List.Sections",
+    "Mathlib.Data.Nat.BitIndices",
+    "Mathlib.Data.Nat.Bitwise",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.Nat.Nth",
+    "Mathlib.Data.Nat.Order.Lemmas",
+    "Mathlib.Data.Nat.Sqrt",
+    "Mathlib.Data.PFun",
+    "Mathlib.Data.Rat.Denumerable",
+    "Mathlib.Data.Rat.Floor",
+    "Mathlib.Data.Set.Basic",
+    "Mathlib.Data.Set.Card",
+    "Mathlib.Data.Set.Card.Arithmetic",
+    "Mathlib.Data.Set.Countable",
+    "Mathlib.Data.Set.Finite.Basic",
+    "Mathlib.Data.Set.Finite.Lattice",
+    "Mathlib.Data.Set.Lattice.Indexed",
+    "Mathlib.Data.Set.Lattice.Order",
+    "Mathlib.Data.Set.Prod",
+    "Mathlib.Data.Stream.Init",
+    "Mathlib.InformationTheory.Coding.Kraft",
+    "Mathlib.InformationTheory.Coding.PrefixFree",
+    "Mathlib.Logic.Equiv.Set",
+    "Mathlib.Logic.Godel.GodelBetaFunction",
+    "Mathlib.MeasureTheory.Integral.Lebesgue.Markov",
+    "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+    "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.NumberTheory.PrimeCounting",
+    "Mathlib.NumberTheory.Real.Irrational",
+    "Mathlib.Order.Filter.AtTopBot.Basic",
+    "Mathlib.Order.Filter.AtTopBot.Defs",
+    "Mathlib.Order.Filter.Finite",
+    "Mathlib.Order.Filter.Germ.Basic",
+    "Mathlib.Order.Filter.Ultrafilter.Basic",
+    "Mathlib.Order.Interval.Finset.Fin",
+    "Mathlib.Order.Interval.Finset.Nat",
+    "Mathlib.Order.Monotone.Defs",
+    "Mathlib.Order.PartialSups",
+    "Mathlib.Order.SuccPred.Nat",
+    "Mathlib.Order.WellFoundedSet",
+    "Mathlib.Probability.Distributions.Bernoulli",
+    "Mathlib.Probability.ProductMeasure",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Tauto",
+    "Mathlib.Topology.Algebra.InfiniteSum.ENNReal",
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Mathlib.Topology.Algebra.Order.Floor",
+    "Mathlib.Topology.Compactness.Compact",
+    "Mathlib.Topology.Constructions",
+    "Mathlib.Topology.Instances.AddCircle.Real",
+    "Mathlib.Topology.Instances.Real.Lemmas",
+    "Mathlib.Topology.LocallyConstant.Basic",
+    "Mathlib.Topology.MetricSpace.Basic",
+    "Mathlib.Topology.MetricSpace.PiNat",
+    "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+    "Mathlib.Topology.Sequences",
+    "Mathlib.Topology.UrysohnsLemma"
+  ],
+  "sources": [
+    {
+      "package": "PaperLib",
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib.lean",
+      "sha256": "3f713af12cc8223507626821496ba152abeb6cb355003a4cacd86db90ec6bb73"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/AlgorithmicRandomness/Basic.lean",
+      "sha256": "45fb64b4d553b2251ed6c9b3bf902e39106f732dde36875a50d3818e6b82ef18"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/AlgorithmicRandomness/KraftChaitin.lean",
+      "sha256": "22201eb33c6ad39f6553f3f0234c20321d0aad84b2d0b0d0423d8660ee0d3377"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/AlgorithmicRandomness/RealRandomness.lean",
+      "sha256": "c0ce6c2af34bca18fd1a93facdc20cef7e14ccd0d09509774921f6e793c37a1c"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/AlgorithmicRandomness/Relativized/Basic.lean",
+      "sha256": "1919cc4fed73af1716d8802634c94b39580eb8f6299d9b91a5a1a15d8643756e"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/AlgorithmicRandomness/Relativized/VanLambalgen.lean",
+      "sha256": "0998fa29235aa2cae72dec310bd62caef06182db63a01f1c428b7745b911ee73"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/AlgorithmicRandomness/Schnorr.lean",
+      "sha256": "e794b43017dd6dfa4dd5ef15750ecc960a113ff33ddc6581d46f0061e96eaca7"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/AlgorithmicRandomness/UniversalTest.lean",
+      "sha256": "8aeadab5538755e8caf01de2d346baf67d8af7592807880d29ac57390a36326d"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/BushyTree/Basic.lean",
+      "sha256": "db3fd1b55548a53593519d3e8e164d05c9a188250364a3d1abdecc96288cf80b"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/BushyTree/Dnc.lean",
+      "sha256": "2c08145113206412778bd91bde84ff3fbeb7d9ef4a8fe740f1948c08e44e476b"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/BushyTree/OraclePrefix.lean",
+      "sha256": "4cd32918be87c332fb2cb71eb5621bec5e9318557ef3bacd7e3cadeeca2a56a3"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/CauchyReal.lean",
+      "sha256": "9e8aa0d0abc7103eb8aff3abf9f0ccf6f52738c11a561b9279a389bf75426973"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/ComputableRat.lean",
+      "sha256": "1f2b9ce2becd07041b1b063303214fc53eaf09f55231f02407b36bfec1c5aca9"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/ComputableReal.lean",
+      "sha256": "6fb4851d4fd99925bc4d6e590400eb400288c01ce403b27ef7def41963fee30a"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/Continuity.lean",
+      "sha256": "130779eaaadb914c974d0cb30978219c365a9b02e85509d357500fe676affb88"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/EffectiveEncoding.lean",
+      "sha256": "d6091183d6236f6927359c8744c2a5cf0725860dbafaa128f1f6e76779b8c224"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/ElementaryFunctions.lean",
+      "sha256": "eec87ca0b2881f2116ccecf3830b7a959400200dd0dd26768c3e0a0e8c3db8ba"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/OracleReal.lean",
+      "sha256": "ef7bd4812d09d408b563bd944e156f56bcd2f1ddb8d4d4b05e1c0ab5da6176b8"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/RepresentedSpace.lean",
+      "sha256": "93ee4711ce7c1d8df7d44603ae02407ed263b46d21b9b91aa00c7fd06ae8ea5a"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/Trigonometric.lean",
+      "sha256": "0ad740f261ed8a36fb155b09188f16f6839b01ebc727dd5a9df22a1e785ea899"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/ComputableAnalysis/WordMachine.lean",
+      "sha256": "b188c91a7fb9b6948f435f20b329241d4366d735f9f469cc55f1335d9cbf353c"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Halting/Completeness.lean",
+      "sha256": "63c6dc89e16c628d91140b9c8488caa4369820e798f49c500c2d03e10234d8c8"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/KolmogorovComplexity/Invariance.lean",
+      "sha256": "a32360513d4f0c511440fe13edc442525ae69e80ff21a4cda718b0a9aea5d834"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/KolmogorovComplexity/Kraft.lean",
+      "sha256": "6be8845f10c7b68fe259a95eed37df8b7041a4ed5067d625aae497b7bf47e203"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/KolmogorovComplexity/PrefixCode.lean",
+      "sha256": "a61d71842aa734e194d05038b15ac2ea600838f6b273ecf7cba05c74f62e88a0"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/KolmogorovComplexity/PrefixMachine.lean",
+      "sha256": "8363cd635e33c8790343e8d82b34d319cb681408c65b57203418976d658c2122"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/KolmogorovComplexity/UpperBound.lean",
+      "sha256": "43524bf6b1b3d321755d16da240a19782f8854a426ad8c206e496a1074603805"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Primrec/Arithmetic.lean",
+      "sha256": "ecb990ea1acaa40332060f1dbf2c11ca6c36524e63f3f34446d3ea9f49a8eb59"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Primrec/Grzegorczyk.lean",
+      "sha256": "f5557e22bddaf9ccd3101c85d57b678d6239fb5ab68951a7ad6bfc77c6517da8"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Primrec/KalmarElementary.lean",
+      "sha256": "7677d7fde417178b54362190f8d05755a333316aac7a22b0f995696d60e243b5"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Simple/EffectiveSimple.lean",
+      "sha256": "3a78afe3d95d5a02121e5e36cd206c38434545ce74c51624f0e9c6971f765ce0"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Simple/Hypersimple.lean",
+      "sha256": "699c7be49dea5ab532cb3586f5eb765431214ed73789a3049113f1309208a3ad"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Simple/Permitting.lean",
+      "sha256": "92ad5f9b9cca9fa5f02009ebc4d071b702a20825bb9df30f5e6e018f31df767e"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/TuringDegree/Basic.lean",
+      "sha256": "f4a545c42f1506f15570ba86b8142a5015562d7a223a275ade62325191c1b476"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/TuringDegree/Enumeration/Basic.lean",
+      "sha256": "55befe2348282d675e5a18a163ade482cb868ddfb2a94d4cae20a36cbb733848"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/TuringDegree/Enumeration/HyperEnumeration.lean",
+      "sha256": "4d26b617d5ad28971eb209da6e0b2900fbb2e6087c288efab92d14ab0bc959a8"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/TuringDegree/Enumeration/Operator.lean",
+      "sha256": "35b33b26e36da865a1b7396b67feb94a99013e2629e4ca5ba74aa55f70035be8"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/TuringDegree/SingleOracle/Enumeration.lean",
+      "sha256": "026e7ebc68f02357697c2741506434657107192d628a98a402f27fcaba6d68e9"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/TuringDegree/SingleOracle/Use/Basic.lean",
+      "sha256": "fe12b765308bf613f9b850ea9ed3fa18cc49e1aa479bb6bf8cb8db6535fca6f8"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/TuringDegree/SingleOracle/Use/Compactness.lean",
+      "sha256": "f6d4b399fb06b3d794698610058cd16f622c1debb182e01ef2654185d1861467"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Weihrauch/Admissibility.lean",
+      "sha256": "a42092fd89d32fa10d1c8d217c04d0de64dbf2f2661613e340111c1bd67223a6"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Weihrauch/Multifunction.lean",
+      "sha256": "0c2a6e70f22bff31a1518e28c1e600dad607d86330005f1dfbeba014782d0ef1"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Computability/Weihrauch/Representation.lean",
+      "sha256": "ea035435e6e424a36ffe1914d0d875a2ed3b6c80d00568d5b61123b5949542f9"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/ArithmeticalComprehension.lean",
+      "sha256": "11da32719bcea2ce5ea5d4aa6003e0fa60fed6af93b688184de785f691f81b3a"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/ArithmeticalFormula.lean",
+      "sha256": "72269cd11a44969f5cd1f2d2a87413e9458388813aca51ea3fe1200d36dfd398"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/Defs.lean",
+      "sha256": "2f296c7ac9af75b0eaca8b64aabaea52f9380ed49842198b16c3c57fe9119130"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/ElementaryCut.lean",
+      "sha256": "9078c9e4af3d801c9938ba33a37f41993d3aab9c930fa187c8ec610c387745d6"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/SecondOrderModel.lean",
+      "sha256": "f6910066212b8f3d61e36a39c153f9c27d8fd5895d32de032d1ae251b07faafc"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/TuringIdeal.lean",
+      "sha256": "754609eb67b75c264d4746de47adc69606bf7d984cb9ceb1be4df5ff04a4b96b"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/WeakArithmetic.lean",
+      "sha256": "020d9a0d634c0d5d7e542072063a097da2fe1b1daf0ca0a6ed5b5a27bcc6e24d"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/WeakArithmeticCoding.lean",
+      "sha256": "57704ff686f7218b53a0a9dfa446bc66705977ae6d477450a15a4272a3eb3ffd"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/WeakArithmeticPrinciples.lean",
+      "sha256": "567002f646c81bf74fc6c89eae087fee7b0c26d31c34d2098e04be2718deb03f"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/Logic/ReverseMathematics/WeakSubsystemEquiv.lean",
+      "sha256": "0d8542a5f6388fb53444a79d59614c30e47d5d5284caaa8029f616813e67be6a"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/SetTheory/Ordinal/KleeneBrouwer/Basic.lean",
+      "sha256": "3d6aea64abeb7edd2c1318133a98855a66d9cf17c6bea640a68fd5d1e732ece5"
+    },
+    {
+      "package": "PaperLib",
+      "path": "PaperLib/SetTheory/Ordinal/KleeneBrouwer/WellFounded.lean",
+      "sha256": "bec4033216a522c56238e1b2da298d54814e1c733ac74776a8cde63b98f7529c"
+    },
+    {
+      "package": "PaperLib",
+      "path": "arxiv/2402.08247/Papers/arxiv_2402_08247/ArithmeticalHierarchy.lean",
+      "sha256": "832ccd0ef952b1fcfa626a8f85839782f3d2f3b67febda5da429469348d86074",
+      "installed_path": "Papers/arxiv_2402_08247/ArithmeticalHierarchy.lean",
+      "source_package": "FormalPapers2024"
+    },
+    {
+      "package": "PaperLib",
+      "path": "arxiv/2402.08247/Papers/arxiv_2402_08247/Defs.lean",
+      "sha256": "ad86aeedb77ef500879261cbb2afbf60c9272808ccdc093ede7cb0294a9fc51b",
+      "installed_path": "Papers/arxiv_2402_08247/Defs.lean",
+      "source_package": "FormalPapers2024"
+    },
+    {
+      "package": "PaperLib",
+      "path": "arxiv/2402.08247/Papers/arxiv_2402_08247/LeftmostRandomness.lean",
+      "sha256": "603fa1768f0a20f4e679e8fc81f625e3f3a52a785d114398d1982df9bd0b7845",
+      "installed_path": "Papers/arxiv_2402_08247/LeftmostRandomness.lean",
+      "source_package": "FormalPapers2024"
+    },
+    {
+      "package": "PaperLib",
+      "path": "arxiv/2402.08247/Papers/arxiv_2402_08247/RandomnessHierarchy.lean",
+      "sha256": "0eb49301bf1af48a8e046c93f69607a75b574b3a93c7599947ac3866ada094b3",
+      "installed_path": "Papers/arxiv_2402_08247/RandomnessHierarchy.lean",
+      "source_package": "FormalPapers2024"
+    },
+    {
+      "package": "PaperLib",
+      "path": "lake-manifest.json",
+      "sha256": "af2083d531e8db635ee4a23c61af72c608132a7504c32b3b1e183286ac5a22ba"
+    },
+    {
+      "package": "PaperLib",
+      "path": "lakefile.toml",
+      "sha256": "eb3ef2f4cfc4c1abc95fa13f86ad810cbf28155722bec416925f9c7b9e8cbda7"
+    },
+    {
+      "package": "PaperLib",
+      "path": "lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "package": "TauCeti",
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti.lean",
+      "sha256": "1e2cafcbe370c2236831c1f2f8c383b24b246c185d2d69f28b458cde79f504eb"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Approximation/Instability.lean",
+      "sha256": "d96fe918f9c18a010b321df17e414bab45a1d78b9f40fb24bd36fd55f7662909"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Approximation/Limit.lean",
+      "sha256": "3a487debf0002066e46440540978578ea00a29f281557cb0479c0bb098934e17"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Approximation/Modulus.lean",
+      "sha256": "d50bd1d8646029c33ef013b26d4b9a30858e33bedf6740ebb3790a739640b683"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Enumeration/Code.lean",
+      "sha256": "cfc73453db1ec71cb63b9e6d41612cf603a2a72effa26e06431fa911244a7b1b"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Enumeration/Domain.lean",
+      "sha256": "6fc2ac94a1ddf55b9f238298c2303deadb7890ae356f9a42e04c5f61830556b5"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Enumeration/Serialization.lean",
+      "sha256": "ba54193ccbd3a79a19295e4911170d8d9aad2fa3d7e614f4f39424e486c1aeac"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Enumeration/Stage.lean",
+      "sha256": "6bd872b3c14720ddf313fedb918da9a196c2a62ae07ac847ee6d9ac354b1a602"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Hierarchy/Basic.lean",
+      "sha256": "c389f938bc7c22dfe7d46cadde41ebf40ec6ab37bcc4a47dc4650a510c741873"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Hierarchy/Closure.lean",
+      "sha256": "ad7506f9fe979c11e2ce91556dc2397dd53ebddfe4b6c529272ae510d2130a70"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Hierarchy/One.lean",
+      "sha256": "3073ab609fa90db5f9f6469d4ebdc5042affe5b5fdff1f7460bac96671eddceb"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Join.lean",
+      "sha256": "fc01d28068550578408e1412f706ce0db5c14ab397ee55df22aedb514595417b"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Jump/Basic.lean",
+      "sha256": "0844399da91c1a3ffa625592a4846977e776d2b42190724ddfc3195d82a0ca6b"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Jump/Iterate.lean",
+      "sha256": "bd64f3c1ea1ccfeb20ca008e998641f383a6d51ca0fe240145361e1665585cfe"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Jump/Low.lean",
+      "sha256": "122fc1175180ef5e0469d8109a181e2bf0499c69e6930748f5eff65b6c8b147c"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Primrec/Bitwise.lean",
+      "sha256": "1d1ecc7c12d7c0d75d005fc67e8b5fc73ef3d14f9d8335a074f01dd78599ad10"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Primrec/FiniteSet.lean",
+      "sha256": "50eb0b0b14e1568f06ca4b6b3db200c1b345d597d8fd7c7bcdc0d973f3aad78d"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Primrec/List.lean",
+      "sha256": "f22f912442beb97f6f38dc27764a1979d22c18c7d2d1da6baf807df17011e6c1"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Priority/Injury/Basic.lean",
+      "sha256": "701a4e8998e75cb8ba51fa35ef24949522ed427f3ec68ed0675d594e28df05da"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Priority/Injury/Causes.lean",
+      "sha256": "a3b347af636d07f20a1729d7b4a9ead53efa94ee0060787649ff33e4a31586ca"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/RE.lean",
+      "sha256": "e98346634bc69249afa3d24dee3c40e26c2b531d1073324ca2c35b2a256d2d86"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/RecursiveIn.lean",
+      "sha256": "96bbbc784b2fa392ea8311099c4dfb2ffbed7daea782a75d10a250674347b954"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Simple/Basic.lean",
+      "sha256": "9ec5980f7abea35f256883fe6e78b3db9ca29a8e1cea0dd88c637b1909e200fe"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Simple/Low.lean",
+      "sha256": "62c6c74e75fcfc244b0fa5823ca7558c4617df9526d2d77092c49bd8e95ff6cf"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Simple/Lowness.lean",
+      "sha256": "80c43851ecd657afe1b60facba4b070e38c2247ff0ef7b6640e7810e504124fe"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Simple/Post.lean",
+      "sha256": "1d05bfc8775555df4e6444337b0e0afe6a268e04f19717bc7427e17e039a8612"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/Simple/Restrained.lean",
+      "sha256": "079c8a3d7f44a11f295d4fc75a27a72c07b8f62da03a4767874259093925b32e"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/SingleOracle/Code.lean",
+      "sha256": "3949df639fd92f20f06d368f4e57fc76a9e6668160d9e542cc177dabe19b8bee"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/SingleOracle/Evaln.lean",
+      "sha256": "038214ec858f7b109013358c532bf64f8a6de5547ced73bc6cefef1870779e9e"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/SingleOracle/Primrec.lean",
+      "sha256": "5847d10a527dcbd6ff6013c68d32bd3c9e6202b0d38395171cc6f717439d3fe3"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/SingleOracle/Recursion.lean",
+      "sha256": "63acbfe5f00696f5ae78b5e903ad118d98f17084be75690c71aa313a773722bb"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/SingleOracle/Relative.lean",
+      "sha256": "931ce8f7ffffa18b66575616836a2440243a907b7b60d1fa0a5810aa0adfdf07"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/SingleOracle/Stage.lean",
+      "sha256": "1f60a53e1cb384601e2a2386f04647c45fbe5812f9ee005305e5512d37d6e037"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/SingleOracle/Universal.lean",
+      "sha256": "bd0d1b46f98753c99944307cc96d1d1d181b1d3c5b330e8c2b1b2de82d1c2c74"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Computability/TuringDegree.lean",
+      "sha256": "88a44f756eee2252fb2e5129908053392f9c87c28428d2632add4b847ffeb302"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Data/Nat/BitIndices.lean",
+      "sha256": "ef1c3b9fcb4614b1af3aabcf36ecff781316a69edf087c9904ad294f08f9365e"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Data/PFun/Basic.lean",
+      "sha256": "c7f59d67b12ab9dc2f896a296a0667e5a643b1c4965e56dd8653f91892a9788f"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Data/Set/Card.lean",
+      "sha256": "781a7407e27b3480a9da300b330b7d974133bca262a0b36cb1a5bd0f6aef9bfe"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Data/Set/Prod.lean",
+      "sha256": "88cbc89fc61d9df126c8ae884f134e9466f42af8f7658dce87623edd0acb4ab6"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Logic/Function/Fiber.lean",
+      "sha256": "1ced076a3689a575f45a8dc65b2fd23f79db3aec8bb01277b48ce1486f2887e5"
+    },
+    {
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Instances/CantorSpace.lean",
+      "sha256": "25b0a4cd46774c60e75102810c390e7d6902aaed18a1adc215ecdff39eae9f86"
+    },
+    {
+      "package": "TauCeti",
+      "path": "lake-manifest.json",
+      "sha256": "3cacd28bb4b3ad2452fd8f4a8fa2222624373cb9df3c19e48413288f7e8816ea"
+    },
+    {
+      "package": "TauCeti",
+      "path": "lakefile.toml",
+      "sha256": "b327004947b76fb29d83802ae54318ea4b0b2ce8b04450dc9830d29ce96a06a0"
+    },
+    {
+      "package": "TauCeti",
+      "path": "lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    }
+  ]
+}
