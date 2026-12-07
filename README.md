@@ -1,7 +1,4 @@
-# Formalized results
-
-Lean formalizations of bounded finite-sums principles, stable Ramsey principles,
-and computability-theoretic separations.
+# Lean formalizations of some reverse-mathematical results on bounded Hindman's theorem
 
 | Statement | Declaration |
 | --- | --- |
