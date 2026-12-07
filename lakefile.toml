@@ -1,0 +1,24 @@
+name = "bounded_hindman"
+defaultTargets = ["Bounded_Hindman"]
+platformIndependent = true
+
+[leanOptions]
+autoImplicit = false
+warn.sorry = true
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+path = ".lake/packages/mathlib"
+
+[[require]]
+name = "TauCeti"
+path = ".lake/packages/TauCeti"
+
+[[require]]
+name = "FormalPapers"
+path = ".lake/packages/PaperLib"
+
+[[lean_lib]]
+name = "Bounded_Hindman"
+globs = ["Bounded_Hindman", "Bounded_Hindman.*"]
