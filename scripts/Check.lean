@@ -18,3 +18,4 @@ import Bounded_Hindman
 #print axioms BoundedHindman.Separation.exists_countermodel_with_computable_instance
 #print axioms BoundedHindman.Separation.exists_omegaModel_RRTTwo_not_HTExactTwo
 #print axioms BoundedHindman.Separation.exists_dnc_degree_missing_computable_instance
+#print axioms BoundedHindman.Separation.exists_rainbow_computableIn

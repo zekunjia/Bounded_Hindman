@@ -1,6 +1,6 @@
 # Bounded sums and Ramsey principles
 
-These Lean 4 proofs establish upper and lower bounds for bounded Hindman principles, an omega-model separation from the rainbow Ramsey theorem, and a computable coloring such that the oracles computing a solution form a null set.
+These Lean 4 proofs establish upper and lower bounds for $`\mathsf{HT}^{\le2}_{2}`$, an omega-model separation from the rainbow Ramsey theorem, and a computable coloring such that the oracles computing an exact-two solution form a null set.
 
 ## Diagram of standard principles
 
@@ -52,7 +52,7 @@ For $`H\subseteq M_{\gt 0}`$, put
 
 | Notation | Meaning in $`(M,\mathcal S)`$ |
 | --- | --- |
-| $`\mathsf{RCA}_0`$ | Recursive comprehension and $`\Sigma^{0}_{1}`$ induction, with number and set parameters. |
+| $`\mathsf{RCA}_0`$ | $`\Delta^{0}_{1}`$ comprehension and $`\Sigma^{0}_{1}`$ induction, with number and set parameters. |
 | $`\mathsf{ACA}_0`$ | $`\mathsf{RCA}_0`$ together with arithmetical comprehension. |
 | $`\mathsf{HT}^{\le2}_{2}`$ (bounded Hindman principle for at most two summands and two colors) | Every coded coloring $`c:M\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$, with $`H\subseteq M_{\gt 0}`$, such that $`c`$ is constant on $`\mathrm{FS}^{\le2}(H)`$. The singleton and pair sums have one common color. |
 | $`\mathsf{HT}^{=2}_{2}`$ (bounded Hindman principle for exactly two summands and two colors) | Every coded coloring $`c:M\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$, with $`H\subseteq M_{\gt 0}`$, such that $`c`$ is constant on $`\mathrm{FS}^{=2}(H)`$. |
@@ -62,7 +62,7 @@ For $`H\subseteq M_{\gt 0}`$, put
 | $`\mathsf{RT}^{1}_{\lt \infty}`$ (infinite pigeonhole principle) | For every $`k\in M`$ with $`k\gt 0`$, every coded coloring $`c:M\to[0,k)_M`$ has an unbounded color class. Here $`[0,k)_M=\lbrace i\in M\mid i\lt k\rbrace`$. |
 | $`\mathsf B\Sigma^{0}_{2}`$ ($`\Sigma^{0}_{2}`$ bounding) | The full bounding scheme for $`\Sigma^{0}_{2}`$ formulas with number and set parameters, as specified below. |
 
-The Hindman principles use distinct positive elements and impose no apartness condition. In $`\mathsf{RRT}^{2}_{2}`$, the subscript bounds the number of pairs receiving a given color; the coloring may use arbitrarily many colors.
+The Hindman principles use distinct positive elements. In $`\mathsf{RRT}^{2}_{2}`$, the subscript bounds the number of pairs receiving a given color; the coloring may use arbitrarily many colors.
 
 ### Stable colorings and definable subsets
 
@@ -139,7 +139,7 @@ g(e)\ne\varphi_e^Z(e).
 
 The notation $`Z'`$ denotes the Turing jump; $`\varnothing'`$ is the halting set. For a function $`g`$ and a set $`A\subseteq\mathbb N`$, $`g\le_T A`$ means that $`A`$ computes the values of $`g`$.
 
-The degree counterexample gives one $`A`$ computing a function DNC relative to $`\varnothing'`$ while computing no exact-two solution to a fixed computable coloring. The relative rainbow theorem shows that, for a computable rainbow instance, every function DNC relative to $`\varnothing'`$ computes an infinite rainbow.
+The degree counterexample gives one $`A`$ computing a function DNC relative to $`\varnothing'`$ while computing no exact-two solution to a fixed computable coloring. The relative rainbow theorem, with $`Z=\varnothing`$, says that if $`f:[\mathbb N]^2\to\mathbb N`$ is computable and uses each color at most twice, every total $`g:\mathbb N\to\mathbb N`$ that is DNC relative to $`\varnothing'`$ computes an infinite set $`R\subseteq\mathbb N`$ on whose pairs $`f`$ is injective.
 
 ## Build and verify
 
