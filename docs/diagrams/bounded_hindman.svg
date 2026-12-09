@@ -2,7 +2,7 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="777.6pt" height="496.8pt" viewBox="0 0 777.6 496.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
-<desc>All comparisons are over RCA_0. Black straight arrows: ACA_0 implies HT_2^(at most 2); HT_2^(at most 2) implies both HT_2^(exactly 2) and D^2_2; D^2_2 is equivalent to SRT^2_2, and implies B Sigma^0_2. A red dashed arrow with a solid arrowhead goes upward from RRT^2_2 to HT_2^(exactly 2), indicating an omega-model of RCA_0 + RRT^2_2 in which HT_2^(exactly 2) fails. The Hindman weakening follows immediately from the definitions. The subscript in RRT^2_2 bounds the multiplicity of each color. An omitted arrow makes no assertion.</desc>
+<desc>All comparisons are over RCA_0. Black straight arrows: ACA_0 implies HT_2^(at most 2); HT_2^(at most 2) implies both HT_2^(exactly 2) and D^2_2; D^2_2 is equivalent to SRT^2_2, and implies B Sigma^0_2, which is equivalent to RT^1_(less than infinity), the infinite pigeonhole principle for every positive number of colors in the model. A red dashed arrow with a solid arrowhead goes upward from RRT^2_2 to HT_2^(exactly 2), indicating an omega-model of RCA_0 + RRT^2_2 in which HT_2^(exactly 2) fails. The Hindman weakening follows immediately from the definitions. The subscript in RRT^2_2 bounds the multiplicity of each color. An omitted arrow makes no assertion.</desc>
  <title>Bounded Hindman principles and Ramsey principles over RCA zero</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -171,15 +171,15 @@ z
 " clip-path="url(#p317707c1a5)" style="fill: #edf0f4"/>
    </g>
    <g id="patch_7">
-    <path d="M 479.52 358.56 
-L 658.08 358.56 
-Q 666 358.56 666 366.48 
-L 666 408.24 
-Q 666 416.16 658.08 416.16 
-L 479.52 416.16 
-Q 471.6 416.16 471.6 408.24 
-L 471.6 366.48 
-Q 471.6 358.56 479.52 358.56 
+    <path d="M 421.92 358.56 
+L 715.68 358.56 
+Q 723.6 358.56 723.6 366.48 
+L 723.6 408.24 
+Q 723.6 416.16 715.68 416.16 
+L 421.92 416.16 
+Q 414 416.16 414 408.24 
+L 414 366.48 
+Q 414 358.56 421.92 358.56 
 z
 " clip-path="url(#p317707c1a5)" style="fill: #edf0f4"/>
    </g>
@@ -249,15 +249,15 @@ z
 " clip-path="url(#p317707c1a5)" style="fill: #ffffff; stroke: #cbd2dc; stroke-width: 1.25; stroke-linejoin: miter"/>
    </g>
    <g id="node-B">
-    <path d="M 479.52 356.4 
-L 658.08 356.4 
-Q 666 356.4 666 364.32 
-L 666 406.08 
-Q 666 414 658.08 414 
-L 479.52 414 
-Q 471.6 414 471.6 406.08 
-L 471.6 364.32 
-Q 471.6 356.4 479.52 356.4 
+    <path d="M 421.92 356.4 
+L 715.68 356.4 
+Q 723.6 356.4 723.6 364.32 
+L 723.6 406.08 
+Q 723.6 414 715.68 414 
+L 421.92 414 
+Q 414 414 414 406.08 
+L 414 364.32 
+Q 414 356.4 421.92 356.4 
 z
 " clip-path="url(#p317707c1a5)" style="fill: #ffffff; stroke: #cbd2dc; stroke-width: 1.25; stroke-linejoin: miter"/>
    </g>
@@ -949,9 +949,9 @@ z
     </g>
    </g>
    <g id="text_8">
-    <!-- $\mathsf{B}\Sigma^{0}_{2}$ -->
-    <g style="fill: #17212f" transform="translate(540.745 394.965) scale(0.31 -0.31)">
-     <defs>
+    <!-- $\mathsf{B}\Sigma^{0}_{2}\;\Longleftrightarrow\;\mathsf{RT}^{1}_{<\infty}$ -->
+    <g style="fill: #17212f" transform="translate(464.667171 394.65) scale(0.3 -0.3)">
+<defs>
       <path id="DejaVuSans-42" d="M 1259 2228 
 L 1259 519 
 L 2272 519 
@@ -999,11 +999,78 @@ L 2850 2494
 L 1353 531 
 z
 " transform="scale(0.015625)"/>
+           <path id="DejaVuSans-31" d="M 793.75 531.25
+L 1825 531.25
+L 1825 4090.625
+L 703.125 3865.625
+L 703.125 4440.625
+L 1818.75 4665.625
+L 2450 4665.625
+L 2450 531.25
+L 3481.25 531.25
+L 3481.25 0
+L 793.75 0
+L 793.75 531.25
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-3c" d="M 4684.375 3150
+L 1459.375 2003.125
+L 4684.375 862.5
+L 4684.375 293.75
+L 678.125 1746.875
+L 678.125 2265.625
+L 4684.375 3718.75
+L 4684.375 3150
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-221e" d="M 2915.625 1090.625
+Q 2818.75 1203.125 2665.625 1465.625
+Q 2456.25 1090.625 2271.875 925
+Q 2040.625 725 1681.25 725
+Q 1259.375 725 981.25 1040.625
+Q 687.5 1371.875 687.5 1918.75
+Q 687.5 2443.75 981.25 2800
+Q 1243.75 3115.625 1687.5 3115.625
+Q 1915.625 3115.625 2084.375 3021.875
+Q 2281.25 2918.75 2415.625 2740.625
+Q 2540.625 2581.25 2665.625 2365.625
+Q 2875 2740.625 3059.375 2906.25
+Q 3290.625 3106.25 3650 3106.25
+Q 4071.875 3106.25 4350 2790.625
+Q 4643.75 2459.375 4643.75 1912.5
+Q 4643.75 1387.5 4350 1031.25
+Q 4087.5 715.625 3643.75 715.625
+Q 3415.625 715.625 3246.875 809.375
+Q 3078.125 893.75 2915.625 1090.625
+z
+M 1646.875 1134.375
+Q 2162.5 1134.375 2471.875 1884.375
+Q 2075 2703.125 1646.875 2703.125
+Q 1334.375 2703.125 1175 2478.125
+Q 1003.125 2237.5 1003.125 1918.75
+Q 1003.125 1568.75 1175 1353.125
+Q 1350 1134.375 1646.875 1134.375
+z
+M 3684.375 2696.875
+Q 3218.75 2696.875 2859.375 1946.875
+Q 3253.125 1128.125 3684.375 1128.125
+Q 3996.875 1128.125 4156.25 1353.125
+Q 4328.125 1593.75 4328.125 1912.5
+Q 4328.125 2262.5 4156.25 2478.125
+Q 3981.25 2696.875 3684.375 2696.875
+z
+" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#DejaVuSans-42" transform="translate(0 0.765625)"/>
      <use xlink:href="#DejaVuSans-3a3" transform="translate(68.603516 0.765625)"/>
      <use xlink:href="#DejaVuSans-30" transform="translate(132.744141 39.046875) scale(0.7)"/>
      <use xlink:href="#DejaVuSans-32" transform="translate(132.744141 -26.578125) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-27fa" transform="translate(226.556207 0.765625)"/>
+     <use xlink:href="#DejaVuSans-52" transform="translate(416.457139 0.765625)"/>
+     <use xlink:href="#DejaVuSans-54" transform="translate(485.939561 0.765625)"/>
+     <use xlink:href="#DejaVuSans-31" transform="translate(547.980576 39.046875) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-3c" transform="translate(561.618271 -26.578125) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-221e" transform="translate(633.908310 -26.578125) scale(0.7)"/>
     </g>
    </g>
   </g>

@@ -5,6 +5,7 @@ import Bounded_Hindman
 #print axioms BoundedHindman.modelsSRTTwo_of_modelsHTTwo
 #print axioms BoundedHindman.modelsBSigmaTwo_of_modelsDTwo
 #print axioms BoundedHindman.modelsRT1Infty_of_modelsDTwo
+#print axioms modelsBSigma_two_iff_modelsRT1Infty
 #print axioms BoundedHindman.modelsDTwo_iff_modelsSRTTwo
 #print axioms BoundedHindman.modelsDTwo_iff_modelsDeltaTwoSubset
 #print axioms BoundedHindman.modelsSRTTwo_iff_pair_formulation

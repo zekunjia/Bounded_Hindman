@@ -6,13 +6,13 @@ These Lean 4 proofs establish upper and lower bounds for $`\mathsf{HT}^{\le2}_{2
 
 The comparisons are over $`\mathsf{RCA}_0`$. Black arrows show implications. The red dashed arrow from $`\mathsf{RRT}^{2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ shows a nonimplication witnessed by an omega-model. An omitted arrow carries no assertion. The [notation table](#notation-and-principles) defines the principles.
 
-![Implications over RCA zero: ACA zero implies bounded Hindman for singletons and pairs, which implies exact-two Hindman and D two two. D two two is equivalent to stable Ramsey for pairs and implies Sigma two bounding. A red dashed arrow from rainbow Ramsey for pairs to exact-two Hindman records an omega-model nonimplication.](docs/diagrams/bounded_hindman.svg)
+![Implications over RCA zero: ACA zero implies bounded Hindman for singletons and pairs, which implies exact-two Hindman and D two two. D two two is equivalent to stable Ramsey for pairs and implies Sigma two bounding, which is equivalent to the infinite pigeonhole principle for every positive number of colors in the model. A red dashed arrow from rainbow Ramsey for pairs to exact-two Hindman records an omega-model nonimplication.](docs/diagrams/bounded_hindman.svg)
 
 The implication from $`\mathsf{HT}^{\le2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ follows immediately by keeping the same solution and dropping the requirement on singletons. The other implications and the separation are given by the Lean declarations in the tables below.
 
 ## Main results
 
-### Implications and equivalent formulations
+### Hindman implications
 
 Fix $`(M,\mathcal S)\models\mathsf{RCA}_0`$, where $`\mathcal S\subseteq\mathcal P(M)`$. These results hold for arbitrary arithmetic models, including nonstandard models. The colorings are coded in $`\mathcal S`$, and the solution sets belong to $`\mathcal S`$. See [model conventions](#model-conventions).
 
@@ -21,9 +21,19 @@ Fix $`(M,\mathcal S)\models\mathsf{RCA}_0`$, where $`\mathcal S\subseteq\mathcal
 | $`\mathsf{ACA}_0\Rightarrow\mathsf{HT}^{\le2}_{2}`$. | `BoundedHindman.modelsHTTwo_of_modelsACA0` |
 | $`\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf D^{2}_{2}`$. | `BoundedHindman.modelsDTwo_of_modelsHTTwo` |
 | $`\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf B\Sigma^{0}_{2}+\mathsf{SRT}^{2}_{2}`$. The bounding conclusion allows both number and set parameters. | `BoundedHindman.modelsBSigmaTwo_and_modelsSRTTwo_of_modelsHTTwo` |
+
+Dzhafarov, Jockusch, Solomon, and Westrick proved that $`\mathsf{HT}^{\le2}_{2}`$ implies $`\mathsf{SRT}^{2}_{2}`$ over $`\mathsf{RCA}_0+\mathsf B\Pi^{0}_{1}`$, where $`\mathsf B\Pi^{0}_{1}`$ is bounding for $`\Pi^{0}_{1}`$ formulas [DJSW17](#references). The implication formalized here holds over $`\mathsf{RCA}_0`$, removing the additional bounding assumption.
+
+### Lean proofs of known results
+
+Chong, Lempp, and Yang proved over $`\mathsf{RCA}_0`$ that $`\mathsf D^{2}_{2}`$ implies $`\mathsf B\Sigma^{0}_{2}`$, completing the equivalence between $`\mathsf D^{2}_{2}`$ and $`\mathsf{SRT}^{2}_{2}`$ [CLY10](#references). Hirst proved that $`\mathsf B\Sigma^{0}_{2}`$ is equivalent to $`\mathsf{RT}^{1}_{\lt\infty}`$ over $`\mathsf{RCA}_0`$ [Hirst87](#references); a proof is also given in [CJS01](#references).
+
+| Statement over $`\mathsf{RCA}_0`$ | Lean declaration |
+| --- | --- |
 | $`\mathsf D^{2}_{2}\Leftrightarrow\mathsf{SRT}^{2}_{2}`$. | `BoundedHindman.modelsDTwo_iff_modelsSRTTwo` |
 | $`\mathsf D^{2}_{2}`$ is equivalent to the following: every $`\Delta^{0}_{2}`$-definable $`A\subseteq M`$ has an unbounded $`G\in\mathcal S`$ contained in $`A`$ or in $`M\setminus A`$. Number and set parameters are allowed. | `BoundedHindman.modelsDTwo_iff_modelsDeltaTwoSubset` |
 | $`\mathsf D^{2}_{2}`$ implies $`\mathsf{RT}^{1}_{\lt \infty}`$ and $`\mathsf B\Sigma^{0}_{2}`$. In the pigeonhole principle, the positive number of colors is an element of $`M`$ and may be nonstandard. | `BoundedHindman.modelsRT1Infty_of_modelsDTwo`; `BoundedHindman.modelsBSigmaTwo_of_modelsDTwo` |
+| $`\mathsf B\Sigma^{0}_{2}\Leftrightarrow\mathsf{RT}^{1}_{\lt\infty}`$. | `modelsBSigma_two_iff_modelsRT1Infty` |
 
 ### Computability and separations
 
@@ -56,7 +66,7 @@ For $`H\subseteq M_{\gt 0}`$, put
 | $`\mathsf{ACA}_0`$ | $`\mathsf{RCA}_0`$ together with arithmetical comprehension. |
 | $`\mathsf{HT}^{\le2}_{2}`$ (bounded Hindman principle for at most two summands and two colors) | Every coded coloring $`c:M\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$, with $`H\subseteq M_{\gt 0}`$, such that $`c`$ is constant on $`\mathrm{FS}^{\le2}(H)`$. The singleton and pair sums have one common color. |
 | $`\mathsf{HT}^{=2}_{2}`$ (bounded Hindman principle for exactly two summands and two colors) | Every coded coloring $`c:M\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$, with $`H\subseteq M_{\gt 0}`$, such that $`c`$ is constant on $`\mathrm{FS}^{=2}(H)`$. |
-| $`\mathsf D^{2}_{2}`$ (the $`\Delta^{0}_{2}`$ infinite-subset principle) | Every coded stable array $`f:M^2\to\lbrace0,1\rbrace`$ has an unbounded $`G\in\mathcal S`$ on which the limiting value is constant. Equivalently, for every $`\Delta^{0}_{2}`$-definable $`A\subseteq M`$, some unbounded $`G\in\mathcal S`$ satisfies $`G\subseteq A`$ or $`G\subseteq M\setminus A`$. |
+| $`\mathsf D^{2}_{2}`$ (the $`\Delta^{0}_{2}`$ infinite-subset principle) | Every coded stable array $`f:M^2\to\lbrace0,1\rbrace`$ has an unbounded $`G\in\mathcal S`$ on which the limiting value is constant. Over $`\mathsf{RCA}_0`$, equivalently, for every $`\Delta^{0}_{2}`$-definable $`A\subseteq M`$, some unbounded $`G\in\mathcal S`$ satisfies $`G\subseteq A`$ or $`G\subseteq M\setminus A`$. |
 | $`\mathsf{SRT}^{2}_{2}`$ (stable Ramsey theorem for pairs and two colors) | Every coded stable coloring $`f:[M]^2\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$ such that $`f`$ is constant on $`[H]^2`$. |
 | $`\mathsf{RRT}^{2}_{2}`$ (rainbow Ramsey theorem for pairs with color multiplicity at most two) | Every coded coloring $`f:[M]^2\to M`$ with each color used on at most two pairs has an unbounded $`H\in\mathcal S`$ such that $`f`$ is injective on $`[H]^2`$. |
 | $`\mathsf{RT}^{1}_{\lt \infty}`$ (infinite pigeonhole principle) | For every $`k\in M`$ with $`k\gt 0`$, every coded coloring $`c:M\to[0,k)_M`$ has an unbounded color class. Here $`[0,k)_M=\lbrace i\in M\mid i\lt k\rbrace`$. |
@@ -111,9 +121,15 @@ The formulas are evaluated in $`(M,\mathcal S)`$. Both $`a`$ and $`b`$ may be no
 
 ## Model conventions
 
-The arithmetic language has $`0,1,+,\cdot,x\mapsto2^x,\leq`$ and set membership. Arithmetical formulas have number quantifiers and may use number and set parameters. For $`m\in\mathbb N`$, the Lean classes $`\Sigma^{0}_{m}`$ and $`\Pi^{0}_{m}`$ are strictly prenex over bounded matrices. They are not defined by closing a prenex class under additional bounded quantifiers.
+The arithmetic language has $`0,1,+,\cdot,x\mapsto2^x,\leq`$ and set membership. Arithmetical formulas have only number quantifiers, no set quantifiers, and may use number and set parameters. For $`m\in\mathbb N`$, the Lean classes $`\Sigma^{0}_{m}`$ and $`\Pi^{0}_{m}`$ are strictly prenex over bounded matrices. They are not defined by closing a prenex class under additional bounded quantifiers.
 
-Colorings, arrays, and functions are represented by sets in $`\mathcal S`$ using fixed numerical coding. For a binary coloring $`c:M\to\lbrace0,1\rbrace`$, its code is $`\lbrace x\in M\mid c(x)=1\rbrace`$. For a binary array $`f:M^2\to\lbrace0,1\rbrace`$, its code is $`\lbrace\langle x,s\rangle\mid x,s\in M,\ f(x,s)=1\rbrace`$.
+Colorings, arrays, and functions are represented by sets in $`\mathcal S`$ using fixed numerical coding. For $`x,s\in M`$, the Cantor pairing function is
+
+```math
+\langle x,s\rangle=\frac{(x+s)(x+s+1)}{2}+s.
+```
+
+Division is computed in $`M`$. For a binary coloring $`c:M\to\lbrace0,1\rbrace`$, its code is $`\lbrace x\in M\mid c(x)=1\rbrace`$. For a binary array $`f:M^2\to\lbrace0,1\rbrace`$, its code is $`\lbrace\langle x,s\rangle\mid x,s\in M,\ f(x,s)=1\rbrace`$.
 
 The implication theorems quantify over arbitrary $`(M,\mathcal S)`$. In the separation modules, the first-order part is $`\mathbb N`$: `ModelsRRTTwo` and `ModelsHTExactTwo` formalize the corresponding principles for omega-models. The countermodel satisfies the rainbow principle for every coloring coded in its second-order part, while one computable exact-two coloring has no solution there.
 
@@ -127,14 +143,14 @@ The null-instance theorem produces one computable $`c`$ such that
 \mu(\mathcal C_c)=0,
 ```
 
-where $`\mu`$ is the fair-coin product measure on $`2^{\mathbb N}`$. Thus almost every oracle computes no solution to that same coloring. The class $`\mathcal C_c`$ includes every oracle above a solution in Turing reducibility.
+where $`\mu`$ is the fair-coin product measure on $`2^{\mathbb N}`$. Thus almost every oracle computes no solution to that same coloring.
 
-For $`Z\subseteq\mathbb N`$, fix the effective enumeration $`(\varphi_e^Z)_{e\in\mathbb N}`$ of partial oracle-computable functions used by the computability library. A total function $`g:\mathbb N\to\mathbb N`$ is diagonally noncomputable (DNC) relative to $`Z`$ when, for every $`e\in\mathbb N`$,
+For $`Z\subseteq\mathbb N`$, fix the effective enumeration $`(\Phi_e^Z)_{e\in\mathbb N}`$ of partial oracle-computable functions used by the computability library. A total function $`g:\mathbb N\to\mathbb N`$ is diagonally noncomputable (DNC) relative to $`Z`$ when, for every $`e\in\mathbb N`$,
 
 ```math
-\varphi_e^Z(e)\downarrow
+\Phi_e^Z(e)\downarrow
 \quad\Longrightarrow\quad
-g(e)\ne\varphi_e^Z(e).
+g(e)\ne\Phi_e^Z(e).
 ```
 
 The notation $`Z'`$ denotes the Turing jump; $`\varnothing'`$ is the halting set. For a function $`g`$ and a set $`A\subseteq\mathbb N`$, $`g\le_T A`$ means that $`A`$ computes the values of $`g`$.
@@ -163,3 +179,10 @@ import Bounded_Hindman
 ```
 
 The main proofs are in the [lower-bound module](Bounded_Hindman/Reduction.lean), [bounding and stable Ramsey module](Bounded_Hindman/BoundingAndStableRamsey.lean), [upper-bound module](Bounded_Hindman/UpperBound.lean), and [separation module](Bounded_Hindman/Separation.lean).
+
+## References
+
+- **CLY10.** C. T. Chong, Steffen Lempp, and Yue Yang. *On the role of the collection principle for $`\Sigma^0_2`$-formulas in second-order reverse mathematics*. Proceedings of the American Mathematical Society **138**(3), 1093–1100, 2010. [DOI](https://doi.org/10.1090/S0002-9939-09-10115-6) · [Author copy](https://people.math.wisc.edu/~slempp/papers/PART.pdf).
+- **Hirst87.** Jeffry L. Hirst. *Combinatorics in Subsystems of Second Order Arithmetic*. PhD thesis, The Pennsylvania State University, 1987. [Author copy](https://www.appstate.edu/~hirstjl/bib/pdf/jhthesis.pdf).
+- **CJS01.** Peter A. Cholak, Carl G. Jockusch Jr., and Theodore A. Slaman. *On the strength of Ramsey’s theorem for pairs*. The Journal of Symbolic Logic **66**(1), 1–55, 2001. [DOI](https://doi.org/10.2307/2694910) · [Author copy](https://math.berkeley.edu/~slaman/papers/cjs.pdf).
+- **DJSW17.** Damir D. Dzhafarov, Carl G. Jockusch Jr., Reed Solomon, and Linda Brown Westrick. *Effectiveness of Hindman’s Theorem for Bounded Sums*. In *Computability and Complexity*, Lecture Notes in Computer Science **10010**, 134–142, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-50062-1_11) · [Author copy](https://lindawestrick.com/papers/hindman.pdf).
