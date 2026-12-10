@@ -6,9 +6,11 @@ These Lean 4 proofs establish upper and lower bounds for $`\mathsf{HT}^{\le2}_{2
 
 The comparisons are over $`\mathsf{RCA}_0`$. Black arrows show implications. The red dashed arrow from $`\mathsf{RRT}^{2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ shows a nonimplication witnessed by an omega-model. An omitted arrow carries no assertion. The [notation table](#notation-and-principles) defines the principles.
 
-![Implications over RCA zero: ACA zero implies bounded Hindman for singletons and pairs, which implies exact-two Hindman and D two two. D two two is equivalent to stable Ramsey for pairs and implies Sigma two bounding, which is equivalent to the infinite pigeonhole principle for every positive number of colors in the model. A red dashed arrow from rainbow Ramsey for pairs to exact-two Hindman records an omega-model nonimplication.](docs/diagrams/bounded_hindman.svg)
+![Implications over RCA zero: ACA zero implies bounded Hindman for singletons and pairs, which implies exact-two Hindman and D two two. Exact-two Hindman implies rainbow Ramsey for pairs, while a red dashed arrow in the reverse direction records an omega-model nonimplication, so rainbow Ramsey is strictly weaker. D two two is equivalent to stable Ramsey for pairs and implies Sigma two bounding, which is equivalent to the infinite pigeonhole principle for every positive number of colors in the model.](docs/diagrams/bounded_hindman.svg)
 
-The implication from $`\mathsf{HT}^{\le2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ follows immediately by keeping the same solution and dropping the requirement on singletons. The other implications and the separation are given by the Lean declarations in the tables below.
+The implication from $`\mathsf{HT}^{=2}_{2}`$ to $`\mathsf{RRT}^{2}_{2}`$ is cited from [CDHJSW19, Corollary 4.5](#references), specialized to addition; this implication is not formalized in this repository. Together with the omega-model nonimplication formalized here, it shows that $`\mathsf{RRT}^{2}_{2}`$ is strictly weaker than $`\mathsf{HT}^{=2}_{2}`$ over $`\mathsf{RCA}_0`$.
+
+The implication from $`\mathsf{HT}^{\le2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ follows immediately by keeping the same solution and dropping the requirement on singletons. The remaining implications and the separation are given by the Lean declarations in the tables below.
 
 ## Main results
 
@@ -69,10 +71,10 @@ For $`H\subseteq M_{\gt 0}`$, put
 | $`\mathsf{RCA}_0`$ | $`\Delta^{0}_{1}`$ comprehension and $`\Sigma^{0}_{1}`$ induction, with number and set parameters. |
 | $`\mathsf{ACA}_0`$ | $`\mathsf{RCA}_0`$ together with arithmetical comprehension. |
 | $`\mathsf{HT}^{\le2}_{2}`$ (bounded Hindman principle for at most two summands and two colors) | Every coded coloring $`c:M\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$, with $`H\subseteq M_{\gt 0}`$, such that $`c`$ is constant on $`\mathrm{FS}^{\le2}(H)`$. The singleton and pair sums have one common color. |
-| $`\mathsf{HT}^{=2}_{2}`$ (bounded Hindman principle for exactly two summands and two colors) | Every coded coloring $`c:M\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$, with $`H\subseteq M_{\gt 0}`$, such that $`c`$ is constant on $`\mathrm{FS}^{=2}(H)`$. |
+| $`\mathsf{HT}^{=2}_{2}`$ (bounded Hindman principle for exactly two summands and two colors) | Every coded coloring $`c:M\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$, with $`H\subseteq M_{\gt 0}`$, such that $`c`$ is constant on $`\mathrm{FS}^{=2}(H)`$. **Formalized here for omega-models** ($`M=\mathbb N`$). |
 | $`\mathsf D^{2}_{2}`$ (the $`\Delta^{0}_{2}`$ infinite-subset principle) | Every coded stable array $`f:M^2\to\lbrace0,1\rbrace`$ has an unbounded $`G\in\mathcal S`$ on which the limiting value is constant. Over $`\mathsf{RCA}_0`$, equivalently, for every $`\Delta^{0}_{2}`$-definable $`A\subseteq M`$, some unbounded $`G\in\mathcal S`$ satisfies $`G\subseteq A`$ or $`G\subseteq M\setminus A`$. |
 | $`\mathsf{SRT}^{2}_{2}`$ (stable Ramsey theorem for pairs and two colors) | Every coded stable coloring $`f:[M]^2\to\lbrace0,1\rbrace`$ has an unbounded $`H\in\mathcal S`$ such that $`f`$ is constant on $`[H]^2`$. |
-| $`\mathsf{RRT}^{2}_{2}`$ (rainbow Ramsey theorem for pairs with color multiplicity at most two) | Every coded coloring $`f:[M]^2\to M`$ with each color used on at most two pairs has an unbounded $`H\in\mathcal S`$ such that $`f`$ is injective on $`[H]^2`$. |
+| $`\mathsf{RRT}^{2}_{2}`$ (rainbow Ramsey theorem for pairs with color multiplicity at most two) | Every coded coloring $`f:[M]^2\to M`$ with each color used on at most two pairs has an unbounded $`H\in\mathcal S`$ such that $`f`$ is injective on $`[H]^2`$. **Formalized here for omega-models** ($`M=\mathbb N`$). |
 | $`\mathsf{RT}^{1}_{\lt \infty}`$ (infinite pigeonhole principle) | For every $`k\in M`$ with $`k\gt 0`$, every coded coloring $`c:M\to[0,k)_M`$ has an unbounded color class. Here $`[0,k)_M=\lbrace i\in M\mid i\lt k\rbrace`$. |
 | $`\mathsf B\Sigma^{0}_{2}`$ ($`\Sigma^{0}_{2}`$ bounding) | The full bounding scheme for $`\Sigma^{0}_{2}`$ formulas with number and set parameters, as specified below. |
 

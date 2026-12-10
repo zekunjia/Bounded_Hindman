@@ -2,7 +2,7 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="777.6pt" height="496.8pt" viewBox="0 0 777.6 496.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
-<desc>All comparisons are over RCA_0. Black straight arrows: ACA_0 implies HT_2^(at most 2); HT_2^(at most 2) implies both HT_2^(exactly 2) and D^2_2; D^2_2 is equivalent to SRT^2_2, and implies B Sigma^0_2, which is equivalent to RT^1_(less than infinity), the infinite pigeonhole principle for every positive number of colors in the model. A red dashed arrow with a solid arrowhead goes upward from RRT^2_2 to HT_2^(exactly 2), indicating an omega-model of RCA_0 + RRT^2_2 in which HT_2^(exactly 2) fails. The Hindman weakening follows immediately from the definitions. The subscript in RRT^2_2 bounds the multiplicity of each color. An omitted arrow makes no assertion.</desc>
+<desc>All comparisons are over RCA_0. Black straight arrows: ACA_0 implies HT_2^(at most 2); HT_2^(at most 2) implies both HT_2^(exactly 2) and D^2_2; HT_2^(exactly 2) implies RRT^2_2, by CDHJSW19, Corollary 4.5 specialized to addition (DOI: 10.3233/COM-180094); D^2_2 is equivalent to SRT^2_2, and implies B Sigma^0_2, which is equivalent to RT^1_(less than infinity), the infinite pigeonhole principle for every positive number of colors in the model. A red dashed arrow with a solid arrowhead goes upward from RRT^2_2 to HT_2^(exactly 2), indicating an omega-model of RCA_0 + RRT^2_2 in which HT_2^(exactly 2) fails. The Hindman weakening follows immediately from the definitions. The subscript in RRT^2_2 bounds the multiplicity of each color. An omitted arrow makes no assertion.</desc>
  <title>Bounded Hindman principles and Ramsey principles over RCA zero</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -71,15 +71,25 @@ L 565.2 343.960657
 z
 " clip-path="url(#p317707c1a5)" style="fill: #202020; stroke: #202020; stroke-width: 2; stroke-linecap: round"/>
    </g>
+   <g id="implication-HTeq-RRT">
+    <path d="M 176.4 300.800391
+Q 176.4 327.098558 176.4 351.160657
+" clip-path="url(#p317707c1a5)" style="fill: none; stroke: #202020; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 180 343.960657
+L 176.4 351.160657
+L 172.8 343.960657
+z
+" clip-path="url(#p317707c1a5)" style="fill: #202020; stroke: #202020; stroke-width: 2; stroke-linecap: round"/>
+   </g>
    <g id="separation-RRT-HTeq-shaft">
-    <path d="M 187.2 354.399609 
-Q 187.2 328.101442 187.2 304.039343 
+    <path d="M 198 354.399609
+Q 198 328.101442 198 304.039343
 " clip-path="url(#p317707c1a5)" style="fill: none; stroke-dasharray: 8,6; stroke-dashoffset: 0; stroke: #bf3038; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="separation-RRT-HTeq-head">
-    <path d="M 183.6 311.239343 
-L 187.2 304.039343 
-L 190.8 311.239343 
+    <path d="M 194.4 311.239343
+L 198 304.039343
+L 201.6 311.239343
 z
 " clip-path="url(#p317707c1a5)" style="fill: #bf3038; stroke: #bf3038; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
