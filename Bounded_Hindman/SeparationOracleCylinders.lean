@@ -1,3 +1,14 @@
+/-
+The finite-prefix representation and finite-use argument in this file are adapted
+from PaperLib/Computability/AlgorithmicRandomness/Relativized/VanLambalgen.lean
+in google-deepmind/formal-papers, revision
+91adefe6461210c45db016e24d90cbff62062886, licensed under Apache-2.0.
+
+The local adaptation proves and exports output-cylinder lemmas against TauCeti's
+oracle evaluator. See dependencies/ATTRIBUTION.md for dependency attribution
+and https://www.apache.org/licenses/LICENSE-2.0 for the license.
+-/
+
 import Bounded_Hindman.SeparationRandomFiberEffective
 import TauCeti.Computability.SingleOracle.Primrec
 
