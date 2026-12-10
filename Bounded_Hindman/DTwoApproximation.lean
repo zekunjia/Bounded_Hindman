@@ -1,3 +1,18 @@
+/-
+The declarations `packedFormula`, `isSigma0_packedFormula`, and
+`holds_packedFormula_iff` are adapted from the formula construction and proof
+in the existential case of the public theorem `exists_single_ex_of_isSigma1`
+in PaperLib/Logic/ReverseMathematics/WeakArithmetic.lean, from
+google-deepmind/formal-papers, revision
+91adefe6461210c45db016e24d90cbff62062886, licensed under Apache-2.0.
+
+The local adaptation extracts the formula and its Sigma_0 proof as separate
+declarations and gives the formula's semantics at a fixed pair code using
+`ExpArith.mUnpair1` and `ExpArith.mUnpair2`.
+See dependencies/ATTRIBUTION.md for attribution and
+dependencies/licenses/Apache-2.0.txt for a copy of the upstream license.
+-/
+
 import Bounded_Hindman.ModelPrinciples
 
 namespace BoundedHindman
