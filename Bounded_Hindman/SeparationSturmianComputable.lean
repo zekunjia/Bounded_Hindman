@@ -1,3 +1,20 @@
+/-
+The lemma `computable_ratFloor` is adapted from the private `computable_rat_floor`
+in PaperLib/Computability/ComputableAnalysis/SolovayReducibility.lean in
+google-deepmind/formal-papers, revision
+91adefe6461210c45db016e24d90cbff62062886, licensed under Apache-2.0.
+
+Upstream notice for the adapted portion:
+Copyright (c) 2026 The PaperLib contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: The PaperLib contributors
+
+The local adaptation renames and exports the lemma and uses `Encodable.encode`
+and `Denumerable.ofNat_encode` in place of the upstream integer-encoding helpers.
+See dependencies/ATTRIBUTION.md for attribution and
+dependencies/licenses/Apache-2.0.txt for a copy of the upstream license.
+-/
+
 module
 
 public import Bounded_Hindman.SeparationSturmianDefs

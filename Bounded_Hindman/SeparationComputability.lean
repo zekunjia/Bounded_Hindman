@@ -1,3 +1,19 @@
+/-
+The lemmas `comp_list_map`, `comp_cond`, `comp_find_nat`, and `rec_find_nat` are
+adapted from private helpers in the following PaperLib modules, respectively:
+- PaperLib/Logic/ReverseMathematics/TuringIdeal.lean
+- PaperLib/Computability/Simple/Cohesive.lean
+- PaperLib/Computability/TuringDegree/EffectiveHindman.lean
+- PaperLib/Computability/TuringDegree/SingleOracle/Enumeration.lean
+
+The sources are from google-deepmind/formal-papers, revision
+91adefe6461210c45db016e24d90cbff62062886, licensed under Apache-2.0.
+The local adaptations rename and export the helpers, adjust proof terms, and
+generalize `comp_list_map` to lists over an inhabited primcodable type.
+See dependencies/ATTRIBUTION.md for the original lemma names and
+dependencies/licenses/Apache-2.0.txt for the license.
+-/
+
 module
 
 public import PaperLib.Computability.TuringDegree.SingleOracle.Enumeration

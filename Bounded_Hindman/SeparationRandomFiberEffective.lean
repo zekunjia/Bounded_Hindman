@@ -1,3 +1,21 @@
+/-
+The lemmas `re_exists` and `re_all_list` are adapted from private helpers in
+PaperLib/Computability/AlgorithmicRandomness/RealRandomness.lean and
+PaperLib/Computability/AlgorithmicRandomness/EffectiveSpace.lean, respectively,
+in google-deepmind/formal-papers, revision
+91adefe6461210c45db016e24d90cbff62062886, licensed under Apache-2.0.
+
+Upstream notice for the portion adapted from RealRandomness.lean:
+Copyright (c) 2026 The PaperLib contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: The PaperLib contributors
+
+The local adaptations rename and export the helpers with adjusted proof terms;
+`re_all_list` uses `List.all` in place of the upstream fold.
+See dependencies/ATTRIBUTION.md for the original lemma names and
+dependencies/licenses/Apache-2.0.txt for a copy of the upstream license.
+-/
+
 import PaperLib.Computability.AlgorithmicRandomness.RealRandomness
 import PaperLib.Computability.ComputableAnalysis.Trigonometric
 import TauCeti.Computability.SingleOracle.Evaln

@@ -17,11 +17,35 @@ Dependencies are selected from
 [Formal Papers](https://github.com/google-deepmind/formal-papers), revision
 `91adefe6461210c45db016e24d90cbff62062886`.
 
+The PaperLib code adapted below is licensed under Apache-2.0. A copy of the
+upstream [license](licenses/Apache-2.0.txt) is included unchanged.
+
 The finite-prefix representation and finite-use argument in
-`Bounded_Hindman/SeparationOracleCylinders.lean` are adapted from the Apache-2.0
-module `PaperLib/Computability/AlgorithmicRandomness/Relativized/VanLambalgen.lean`.
+[SeparationOracleCylinders.lean](../Bounded_Hindman/SeparationOracleCylinders.lean)
+are adapted from
+[VanLambalgen.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/AlgorithmicRandomness/Relativized/VanLambalgen.lean).
 The local version proves and exports output-cylinder lemmas against TauCeti's
 oracle evaluator.
+
+Seven helpers are adapted from private PaperLib declarations at the same revision:
+
+| Local module | Local helper | Private PaperLib helper and source |
+| --- | --- | --- |
+| [SeparationComputability.lean](../Bounded_Hindman/SeparationComputability.lean) | `comp_list_map` | `computableIn_list_map_nat` in [TuringIdeal.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/ReverseMathematics/TuringIdeal.lean#L49-L59) |
+| [SeparationComputability.lean](../Bounded_Hindman/SeparationComputability.lean) | `comp_cond` | `computableIn_cond` in [Cohesive.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/Simple/Cohesive.lean#L73-L77) |
+| [SeparationComputability.lean](../Bounded_Hindman/SeparationComputability.lean) | `comp_find_nat` | `computableIn_find_nat` in [EffectiveHindman.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/TuringDegree/EffectiveHindman.lean#L239-L260) |
+| [SeparationComputability.lean](../Bounded_Hindman/SeparationComputability.lean) | `rec_find_nat` | `recursiveIn_rfind_bool` in [Enumeration.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/TuringDegree/SingleOracle/Enumeration.lean#L523-L535) |
+| [SeparationRandomFiberEffective.lean](../Bounded_Hindman/SeparationRandomFiberEffective.lean) | `re_exists` | `rePred_exists_primcodable` in [RealRandomness.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/AlgorithmicRandomness/RealRandomness.lean#L98-L128) |
+| [SeparationRandomFiberEffective.lean](../Bounded_Hindman/SeparationRandomFiberEffective.lean) | `re_all_list` | `rePred_forall_mem_list` in [EffectiveSpace.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/AlgorithmicRandomness/EffectiveSpace.lean#L181-L220) |
+| [SeparationSturmianComputable.lean](../Bounded_Hindman/SeparationSturmianComputable.lean) | `computable_ratFloor` | `computable_rat_floor` in [SolovayReducibility.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/ComputableAnalysis/SolovayReducibility.lean#L461-L475) |
+
+The local adaptations rename and export the helpers in this project's namespaces
+and adjust their proof terms. In particular, `comp_list_map` generalizes list
+elements from natural numbers to an inhabited primcodable type, `re_all_list`
+uses `List.all` instead of a Boolean fold, and `computable_ratFloor` uses the
+standard integer-encoding declarations. The local module headers identify these
+adaptations and retain the copyright and author notices from `RealRandomness.lean`
+and `SolovayReducibility.lean`.
 
 ## Leftmost random sequence
 

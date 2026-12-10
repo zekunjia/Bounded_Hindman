@@ -6,7 +6,7 @@ in google-deepmind/formal-papers, revision
 
 The local adaptation proves and exports output-cylinder lemmas against TauCeti's
 oracle evaluator. See dependencies/ATTRIBUTION.md for dependency attribution
-and https://www.apache.org/licenses/LICENSE-2.0 for the license.
+and dependencies/licenses/Apache-2.0.txt for a copy of the upstream license.
 -/
 
 import Bounded_Hindman.SeparationRandomFiberEffective

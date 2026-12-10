@@ -89,6 +89,24 @@ For $`H\subseteq M_{\gt 0}`$, put
 
 The Hindman principles use distinct positive elements. For the exact-two principle, see [DJSW17, §4](#references) and [CDHJSW19](#references). In $`\mathsf{RRT}^{2}_{2}`$, the subscript bounds the number of pairs receiving a given color; the coloring may use arbitrarily many colors.
 
+### Lean definition index
+
+The following definitions give the formal statements of these principles and the relative DNC condition. PaperLib links use the pinned dependency revision.
+
+| Principle or condition | Lean definition | Source |
+| --- | --- | --- |
+| $`\mathsf{RCA}_0`$ | `ModelsRCA0` | [PaperLib: SecondOrderModel.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/ReverseMathematics/SecondOrderModel.lean#L957) |
+| $`\mathsf{ACA}_0`$ | `ModelsACA0` | [PaperLib: SecondOrderModel.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/ReverseMathematics/SecondOrderModel.lean#L967) |
+| $`\mathsf{HT}^{\le2}_{2}`$ | `BoundedHindman.ModelsHTTwo` | [ModelPrinciples.lean](Bounded_Hindman/ModelPrinciples.lean) |
+| $`\mathsf{HT}^{=2}_{2}`$ (omega-models) | `BoundedHindman.Separation.ModelsHTExactTwo` | [SeparationModel.lean](Bounded_Hindman/SeparationModel.lean) |
+| $`\mathsf D^{2}_{2}`$ (stable arrays) | `BoundedHindman.ModelsDTwo` | [ModelPrinciples.lean](Bounded_Hindman/ModelPrinciples.lean) |
+| $`\Delta^{0}_{2}`$ infinite-subset principle | `BoundedHindman.ModelsDeltaTwoSubset` | [DTwoFormulations.lean](Bounded_Hindman/DTwoFormulations.lean) |
+| $`\mathsf{SRT}^{2}_{2}`$ | `BoundedHindman.ModelsSRTTwo` | [StableRamseyDefs.lean](Bounded_Hindman/StableRamseyDefs.lean) |
+| $`\mathsf{RRT}^{2}_{2}`$ (omega-models) | `BoundedHindman.Separation.ModelsRRTTwo` | [SeparationRainbowDefs.lean](Bounded_Hindman/SeparationRainbowDefs.lean) |
+| $`\mathsf{RT}^{1}_{\lt\infty}`$ | `ModelsRT1Infty` | [PaperLib: WeakSubsystemEquiv.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/ReverseMathematics/WeakSubsystemEquiv.lean#L44) |
+| $`\mathsf B\Sigma^{0}_{2}`$ | `ModelsBSigma 2` | [PaperLib: SecondOrderModel.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/ReverseMathematics/SecondOrderModel.lean#L902) |
+| DNC relative to $`Z`$ | `Computability.IsDNCRelativeTo Z g` | [PaperLib: Dnc.lean](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Computability/BushyTree/Dnc.lean#L180) |
+
 ### Stable colorings and definable subsets
 
 An array $`f:M^2\to\lbrace0,1\rbrace`$ is stable when, for every $`x\in M`$, there are $`e\in\lbrace0,1\rbrace`$ and $`t\in M`$ such that $`f(x,s)=e`$ for all $`s\in M`$ with $`s\geq t`$. The value $`e`$ and the stage $`t`$ may depend on $`x`$.
@@ -144,7 +162,7 @@ Colorings, arrays, and functions are represented by sets in $`\mathcal S`$ using
 \langle x,s\rangle=\frac{(x+s)(x+s+1)}{2}+s.
 ```
 
-Division is computed in $`M`$. For a binary coloring $`c:M\to\lbrace0,1\rbrace`$, its code is $`\lbrace x\in M\mid c(x)=1\rbrace`$. For a binary array $`f:M^2\to\lbrace0,1\rbrace`$, its code is $`\lbrace\langle x,s\rangle\mid x,s\in M,\ f(x,s)=1\rbrace`$. A function $`c:M\to M`$, including a coloring for $`\mathsf{RT}^{1}_{\lt\infty}`$, is coded when its graph $`\lbrace\langle x,c(x)\rangle\mid x\in M\rbrace`$ belongs to $`\mathcal S`$.
+Division is computed in $`M`$. For a binary coloring $`c:M\to\lbrace0,1\rbrace`$, its code is $`\lbrace x\in M\mid c(x)=1\rbrace`$. For a binary array $`f:M^2\to\lbrace0,1\rbrace`$, its code is $`\lbrace\langle x,s\rangle\mid x,s\in M,\ f(x,s)=1\rbrace`$. Two-color colorings of $`[M]^2`$ are represented by binary arrays; entries outside $`x\lt y`$ are ignored. A function $`c:M\to M`$, including a coloring for $`\mathsf{RT}^{1}_{\lt\infty}`$, is coded when its graph $`\lbrace\langle x,c(x)\rangle\mid x\in M\rbrace`$ belongs to $`\mathcal S`$.
 
 The implication theorems quantify over arbitrary $`(M,\mathcal S)`$. The separation modules use Mathlib's `Nat.pair` for pair colorings and function graphs. Their first-order part is $`\mathbb N`$: `ModelsRRTTwo` and `ModelsHTExactTwo` formalize the corresponding principles for omega-models. The countermodel satisfies the rainbow principle for every coloring coded in its second-order part, while one computable exact-two coloring has no solution there.
 
