@@ -4,10 +4,10 @@ These Lean 4 proofs establish upper and lower bounds for $`\mathsf{HT}^{\le2}_{2
 
 The results answer the following published questions:
 
-- **Provability in $`\mathsf{ACA}_0`$.** The implication $`\mathsf{ACA}_0\Rightarrow\mathsf{HT}^{\le2}_{2}`$ gives a positive answer, for two colors and sums of at most two elements, to the upper-bound question in [DJSW17, §4](#references), also stated for this case in [CDHJSW19, §1](#references).
-- **The bounding assumption in the stable Ramsey implication.** The proof of $`\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf{SRT}^{2}_{2}`$ over $`\mathsf{RCA}_0`$ answers the question following [DJSW17, Corollary 2.4](#references): the additional $`\mathsf B\Pi^{0}_{1}`$ assumption is unnecessary.
-- **Rainbow Ramsey versus exact-two Hindman.** The omega-model separation answers [CDHJSW19, Question 5.2](#references) negatively: $`\mathsf{RRT}^{2}_{2}`$ does not imply $`\mathsf{HT}^{=2}_{2}`$ over $`\mathsf{RCA}_0`$.
-- **DNC degrees and computable exact-two instances.** There are a degree $`\mathbf a`$ computing a function DNC relative to $`\varnothing'`$ and a computable $`\mathsf{HT}^{=2}_{2}`$ instance with no $`\mathbf a`$-computable solution. This gives a negative answer to [CDHJSW19, Question 5.6](#references), which asks whether every such degree computes a solution to every computable instance.
+- **Whether $`\mathsf{HT}^{\le2}_{2}`$ is provable in $`\mathsf{ACA}_0`$.** The upper bound gives a positive answer to the question in [DJSW17, §4](#references), also stated for this case in [CDHJSW19, §1](#references).
+- **Whether $`\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf{SRT}^{2}_{2}`$ holds over $`\mathsf{RCA}_0`$ alone.** The proof eliminates the additional $`\mathsf B\Pi^{0}_{1}`$ assumption in [DJSW17, Corollary 2.4](#references), answering the question posed after its proof.
+- **Whether $`\mathsf{RRT}^{2}_{2}\Rightarrow\mathsf{HT}^{=2}_{2}`$ holds over $`\mathsf{RCA}_0`$.** The omega-model separation gives a negative answer to [CDHJSW19, Question 5.2](#references).
+- **Whether every degree computing a function DNC relative to $`\varnothing'`$ computes a solution to every computable $`\mathsf{HT}^{=2}_{2}`$ instance.** The degree counterexample gives a negative answer to [CDHJSW19, Question 5.6](#references).
 
 A paper presenting these results and their proofs is in preparation.
 
