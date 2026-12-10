@@ -2,6 +2,15 @@
 
 These Lean 4 proofs establish upper and lower bounds for $`\mathsf{HT}^{\le2}_{2}`$, construct an omega-model of $`\mathsf{RCA}_0+\mathsf{RRT}^{2}_{2}+\neg\mathsf{HT}^{=2}_{2}`$, and produce a computable coloring such that the oracles computing an exact-two solution form a null set.
 
+The results answer the following published questions:
+
+- **Provability in $`\mathsf{ACA}_0`$.** The implication $`\mathsf{ACA}_0\Rightarrow\mathsf{HT}^{\le2}_{2}`$ gives a positive answer, for two colors and sums of at most two elements, to the upper-bound question in [DJSW17, §4](#references), also stated for this case in [CDHJSW19, §1](#references).
+- **The bounding assumption in the stable Ramsey implication.** The proof of $`\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf{SRT}^{2}_{2}`$ over $`\mathsf{RCA}_0`$ answers the question following [DJSW17, Corollary 2.4](#references): the additional $`\mathsf B\Pi^{0}_{1}`$ assumption is unnecessary.
+- **Rainbow Ramsey versus exact-two Hindman.** The omega-model separation answers [CDHJSW19, Question 5.2](#references) negatively: $`\mathsf{RRT}^{2}_{2}`$ does not imply $`\mathsf{HT}^{=2}_{2}`$ over $`\mathsf{RCA}_0`$.
+- **DNC degrees and computable exact-two instances.** There are a degree $`\mathbf a`$ computing a function DNC relative to $`\varnothing'`$ and a computable $`\mathsf{HT}^{=2}_{2}`$ instance with no $`\mathbf a`$-computable solution. This gives a negative answer to [CDHJSW19, Question 5.6](#references), which asks whether every such degree computes a solution to every computable instance.
+
+A paper presenting these results and their proofs is in preparation.
+
 ## Diagram of standard principles
 
 The comparisons are over $`\mathsf{RCA}_0`$. Black arrows show implications. The red dashed arrow from $`\mathsf{RRT}^{2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ shows a nonimplication witnessed by an omega-model. An omitted arrow carries no assertion. The [notation table](#notation-and-principles) defines the principles.
