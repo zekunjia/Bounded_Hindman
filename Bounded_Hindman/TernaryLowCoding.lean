@@ -6,11 +6,6 @@ open ExpArith
 
 variable {M : Type*} [ExpArith M] {S : Set (Set M)}
 
-private theorem two_lt_three : (2 : M) < 3 := by
-  convert ExpArith.lt_add_one (2 : M) using 1; norm_num
-
-private theorem three_pos : (0 : M) < 3 := lt_trans ExpArith.two_pos two_lt_three
-
 theorem suffixTwo_mod_three (q : M) : modM (3 * q + 2) (3 : M) = 2 :=
   (divM_eq_and_modM_eq (by rfl) (two_lt_three (M := M))).2
 

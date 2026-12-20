@@ -15,6 +15,7 @@ import Bounded_Hindman
 #print axioms BoundedHindman.DTwoBounding.strictComparisonStable_of_key_permutations
 #print axioms BoundedHindman.modelsDTwo_of_modelsHTTwo
 #print axioms BoundedHindman.modelsHTTwo_of_modelsACA0
+#print axioms BoundedHindman.modelsHTTwoThree_of_modelsACA0
 #print axioms BoundedHindman.Separation.exists_computable_null_exactTwo_instance
 #print axioms BoundedHindman.Separation.exists_countermodel_with_computable_instance
 #print axioms BoundedHindman.Separation.exists_omegaModel_RRTTwo_not_HTExactTwo

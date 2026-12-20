@@ -7,9 +7,10 @@ open ExpArith
 
 variable {M : Type*} [ExpArith M] {S : Set (Set M)}
 
-private theorem three_pos_model : (0 : M) < 3 := by
-  have h : (0 : M) < (2 : M) + 1 := lt_trans ExpArith.two_pos (ExpArith.lt_add_one 2)
-  convert h using 1; norm_num
+theorem two_lt_three : (2 : M) < 3 := by
+  convert ExpArith.lt_add_one (2 : M) using 1; norm_num
+
+theorem three_pos : (0 : M) < 3 := lt_trans ExpArith.two_pos two_lt_three
 
 def PowerDivides (p : TernaryPowerData M) (a x : M) : Prop :=
   ∃ q : M, x = p.pow3 a * q
@@ -154,7 +155,7 @@ theorem lowQuotient_le (hRCA : ModelsRCA0 M S)
   divM_le hRCA.1.1 (p.pow3_pos _)
 
 theorem modM_three_mul (q : M) : modM (3 * q) (3 : M) = 0 := by
-  exact (divM_eq_and_modM_eq (by rw [add_zero]) (three_pos_model (M := M))).2
+  exact (divM_eq_and_modM_eq (by rw [add_zero]) (three_pos (M := M))).2
 
 theorem lowQuotient_mod_ne_zero (hRCA : ModelsRCA0 M S)
     (p : TernaryPowerData M) (hp : IsCodedFun M S p.pow3)
@@ -162,7 +163,7 @@ theorem lowQuotient_mod_ne_zero (hRCA : ModelsRCA0 M S)
     modM (lowQuotient hRCA p hp x) 3 ≠ 0 := by
   intro hz
   have hq := mul_divM_add_modM hRCA.1.1
-    (a := lowQuotient hRCA p hp x) (three_pos_model (M := M))
+    (a := lowQuotient hRCA p hp x) (three_pos (M := M))
   rw [hz, add_zero] at hq
   apply not_powerDivides_low_succ hRCA p hp hx
   refine ⟨divM (lowQuotient hRCA p hp x) 3, ?_⟩
@@ -213,7 +214,7 @@ theorem lowQuotient_mod_cases (hRCA : ModelsRCA0 M S)
       modM (lowQuotient hRCA p hp x) 3 = 2 := by
   apply positive_lt_three_cases
   · exact lt_of_le_of_ne zero_le (Ne.symm (lowQuotient_mod_ne_zero hRCA p hp hx))
-  · exact modM_lt hRCA.1.1 (three_pos_model (M := M))
+  · exact modM_lt hRCA.1.1 (three_pos (M := M))
 
 noncomputable def lowPhase (hRCA : ModelsRCA0 M S)
     (p : TernaryPowerData M) (hp : IsCodedFun M S p.pow3) (x : M) : Bool := by
@@ -240,9 +241,9 @@ theorem lowQuotient_mod_eq_of_phase_eq (hRCA : ModelsRCA0 M S)
 theorem modM_add_three_mul (hI0 : ModelsISigma 0 M S) (q t : M) :
     modM (q + 3 * t) 3 = modM q 3 := by
   have heq : q + 3 * t = 3 * (divM q 3 + t) + modM q 3 := by
-    conv_lhs => lhs; rw [← mul_divM_add_modM hI0 (a := q) (three_pos_model (M := M))]
+    conv_lhs => lhs; rw [← mul_divM_add_modM hI0 (a := q) (three_pos (M := M))]
     ring
-  exact (divM_eq_and_modM_eq heq (modM_lt hI0 (three_pos_model (M := M)))).2
+  exact (divM_eq_and_modM_eq heq (modM_lt hI0 (three_pos (M := M)))).2
 
 theorem low_same_add (hRCA : ModelsRCA0 M S)
     (p : TernaryPowerData M) (hp : IsCodedFun M S p.pow3)
@@ -262,8 +263,8 @@ theorem low_same_add (hRCA : ModelsRCA0 M S)
       _ = _ := by rw [hlo]; ring
   have hm : modM qx 3 = modM qy 3 :=
     lowQuotient_mod_eq_of_phase_eq hRCA p hp hx hy hphase
-  have hxdiv := mul_divM_add_modM hRCA.1.1 (a := qx) (three_pos_model (M := M))
-  have hydiv := mul_divM_add_modM hRCA.1.1 (a := qy) (three_pos_model (M := M))
+  have hxdiv := mul_divM_add_modM hRCA.1.1 (a := qx) (three_pos (M := M))
+  have hydiv := mul_divM_add_modM hRCA.1.1 (a := qy) (three_pos (M := M))
   rcases lowQuotient_mod_cases hRCA p hp hy with hy1 | hy2
   · have hx1 : modM qx 3 = 1 := hm.trans hy1
     have hsum : qx + qy = 3 * (divM qx 3 + divM qy 3) + 2 := by

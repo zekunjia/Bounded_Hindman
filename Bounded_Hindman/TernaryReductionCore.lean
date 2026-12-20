@@ -6,7 +6,7 @@ variable {M : Type*} [ExpArith M]
 
 def Unbounded (H : Set M) : Prop := ∀ b : M, ∃ x ∈ H, b < x
 
-def Homogeneous (c : M → Bool) (H : Set M) (e : Bool) : Prop :=
+def Homogeneous {α : Type*} (c : M → α) (H : Set M) (e : α) : Prop :=
   (∀ x ∈ H, 0 < x) ∧
   (∀ x ∈ H, c x = e) ∧
   (∀ x ∈ H, ∀ y ∈ H, x < y → c (x + y) = e)
