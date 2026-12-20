@@ -4,7 +4,7 @@ These Lean 4 proofs establish $`\mathsf{ACA}_0\Rightarrow\mathsf{HT}^{\le2}_{3}`
 
 The results answer the following published questions:
 
-- **Whether $`\mathsf{HT}^{\le2}_{2}`$ is provable in $`\mathsf{ACA}_0`$.** The upper bound gives a positive answer to the question in [DJSW17, §4](#references), also stated for this case in [CDHJSW19, §1](#references).
+- **Provability of bounded Hindman principles in $`\mathsf{ACA}_0`$.** [DJSW17, §4](#references) asks whether any of the principles $`\mathsf{HT}^{\le n}_k`$ with $`n,k>1`$ are provable in $`\mathsf{ACA}_0`$. We answer affirmatively for $`(n,k)=(2,2)`$ and $`(2,3)`$. This settles one direction of the comparison in [CDHJSW19, §1](#references). Whether $`\mathsf{HT}^{\le2}_{2}`$ implies $`\mathsf{ACA}_0`$ over $`\mathsf{RCA}_0`$ remains open.
 - **Whether $`\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf{SRT}^{2}_{2}`$ holds over $`\mathsf{RCA}_0`$ alone.** The proof eliminates the additional $`\mathsf B\Pi^{0}_{1}`$ assumption in [DJSW17, Corollary 2.4](#references), answering the question posed after its proof.
 - **Whether $`\mathsf{RRT}^{2}_{2}\Rightarrow\mathsf{HT}^{=2}_{2}`$ holds over $`\mathsf{RCA}_0`$.** The omega-model separation gives a negative answer to [CDHJSW19, Question 5.2](#references).
 - **Whether every degree computing a function DNC relative to $`\varnothing'`$ computes a solution to every computable $`\mathsf{HT}^{=2}_{2}`$ instance.** The degree counterexample gives a negative answer to [CDHJSW19, Question 5.6](#references).
