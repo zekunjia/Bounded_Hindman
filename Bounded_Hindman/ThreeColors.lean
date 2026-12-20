@@ -8,9 +8,9 @@ import Bounded_Hindman.TernaryLow
 /-!
 # Three colors and sums of at most two distinct terms
 
-The two speeds in Appendix E are the action and its restriction to the even
-times. All actions below use the one-sided model of words. In particular, a
-visit is indexed by the start (not the center) of the visiting block.
+The proof uses one-sided words and indexes each occurrence of a block by
+its starting position. By combining the shift with its restriction to even
+times, we compare one pair of words at time `t` and another at time `2 * t`.
 -/
 
 namespace BoundedHindman

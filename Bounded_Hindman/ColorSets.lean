@@ -3,11 +3,11 @@ import Bounded_Hindman.CodedProducts
 import Bounded_Hindman.ReturnTest
 
 /-!
-# The minimal family of color sets (Appendix E.2)
+# A minimal family of color sets
 
 All finite searches and the construction of a homogeneous set are internal to
-the given model. In place of minimizing a sum of cardinalities, we stabilize
-the possible incidences, one coded pair (position, color) at a time.
+the given model. We stabilize which colors can occur in each column, one
+coded pair (position, color) at a time.
 -/
 
 namespace BoundedHindman.ColorSets
@@ -251,8 +251,11 @@ private theorem solution_of_extensions (hACA : ModelsACA0 M S) (c : CodedWord M 
     · rw [add_comm]
       exact hpair j i hji
 
-/-- Appendix E.2: every sufficiently late source occurrence of u reads from
-D in each column, but an even sum of two visits reads outside D at its half. -/
+/-- If `c` has no solution, choose a block `u`, an offset `A`, a threshold `C`,
+and color sets `D x` for `x < r`. If `u` occurs at `p > C` in `c`, every path
+`F` in `T` beginning with `u` satisfies `F (p + A + x) ∈ D x`. In contrast,
+if `u` occurs at `i` and `j` in a path `Z` in `T` and `i + j + A + x = 2 * t`,
+then `Z t ∉ D x`. -/
 theorem minimal (hACA : ModelsACA0 M S) (c : CodedWord M S 3)
     (T : WordTree M S 3 2) (hT : T.UnboundedLengths)
     (hinv : T.ForwardInvariant hACA ReindexAction.oneSidedShift)

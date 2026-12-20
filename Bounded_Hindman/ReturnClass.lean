@@ -14,8 +14,12 @@ local notation "P" => CodedWord.pair h three_pos
 local notation "prod" => productAction h
 local notation "D" => ReindexAction.oneSidedShift (M := M) (S := S)
 
-/-- Appendix E: one class supports returns for every minimal reference,
-as well as a minimal extension by two words with different first letters. -/
+/-- A single `ReturnEq` class works for every minimal reference word `V`.
+For each such `V`, there is a word `Q` in the class such that for every
+length `l`, at arbitrarily late times the shift of `c` agrees with `Q` and
+the action on `V` agrees with `V`, both on the first `l` letters.
+The class also contains two words with different first letters that form
+a minimal triple with `V`. -/
 theorem common (T : Tree) (hT : T.UnboundedLengths)
     (hinv : T.ForwardInvariant h D) (hdense : T.DenseOrbits h D) (c : W)
     (hsources : ∀ z, T.HasPath z → (oneSidedShift.orbitFamily h c).CofinalLimit z)
