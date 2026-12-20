@@ -1,6 +1,6 @@
 # Bounded sums and Ramsey principles
 
-These Lean 4 proofs establish the three-color upper bound $`\mathsf{ACA}_0\Rightarrow\mathsf{HT}^{\le2}_{3}`$, give upper and lower bounds for $`\mathsf{HT}^{\le2}_{2}`$, construct an omega-model of $`\mathsf{RCA}_0+\mathsf{RRT}^{2}_{2}+\neg\mathsf{HT}^{=2}_{2}`$, and produce a computable coloring such that the oracles computing an exact-two solution form a null set.
+These Lean 4 proofs establish $`\mathsf{ACA}_0\Rightarrow\mathsf{HT}^{\le2}_{3}`$, give upper and lower bounds for $`\mathsf{HT}^{\le2}_{2}`$, construct an omega-model of $`\mathsf{RCA}_0+\mathsf{RRT}^{2}_{2}+\neg\mathsf{HT}^{=2}_{2}`$, and produce a computable coloring such that the oracles computing an exact-two solution form a null set.
 
 The results answer the following published questions:
 
@@ -13,13 +13,13 @@ A paper presenting these results and their proofs is in preparation.
 
 ## Diagram of standard principles
 
-The diagram shows the binary comparisons over $`\mathsf{RCA}_0`$. Black arrows show implications. The red dashed arrow from $`\mathsf{RRT}^{2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ shows a nonimplication witnessed by an omega-model. An omitted arrow carries no assertion. The [notation table](#notation-and-principles) defines the principles.
+The comparisons are over $`\mathsf{RCA}_0`$. Black arrows show implications. The red dashed arrow from $`\mathsf{RRT}^{2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ shows a nonimplication witnessed by an omega-model. An omitted arrow carries no assertion. The [notation table](#notation-and-principles) defines the principles.
 
-![Implications over RCA zero: ACA zero implies bounded Hindman for singletons and pairs, which implies exact-two Hindman and D two two. Exact-two Hindman implies rainbow Ramsey for pairs, while a red dashed arrow in the reverse direction records an omega-model nonimplication, so rainbow Ramsey is strictly weaker. D two two is equivalent to stable Ramsey for pairs and implies Sigma two bounding, which is equivalent to the infinite pigeonhole principle for every positive number of colors in the model.](docs/diagrams/bounded_hindman.svg)
+![Implications over RCA zero: ACA zero implies HT^{≤2}_3, which implies HT^{≤2}_2. The latter implies HT^{=2}_2 and D two two. Exact-two Hindman implies rainbow Ramsey for pairs, while a red dashed arrow in the reverse direction records an omega-model nonimplication, so rainbow Ramsey is strictly weaker. D two two is equivalent to stable Ramsey for pairs and implies Sigma two bounding, which is equivalent to the infinite pigeonhole principle for every positive number of colors in the model.](docs/diagrams/bounded_hindman.svg)
 
 The implication from $`\mathsf{HT}^{=2}_{2}`$ to $`\mathsf{RRT}^{2}_{2}`$ is cited from [CDHJSW19, Corollary 4.5](#references), specialized to addition; this implication is not formalized in this repository. Together with the omega-model nonimplication formalized here, it shows that $`\mathsf{RRT}^{2}_{2}`$ is strictly weaker than $`\mathsf{HT}^{=2}_{2}`$ over $`\mathsf{RCA}_0`$.
 
-The implication from $`\mathsf{HT}^{\le2}_{2}`$ to $`\mathsf{HT}^{=2}_{2}`$ follows immediately by keeping the same solution and dropping the requirement on singletons. The remaining implications and the separation are given by the Lean declarations in the tables below.
+The implications $`\mathsf{HT}^{\le2}_{3}\Rightarrow\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf{HT}^{=2}_{2}`$ follow by allowing one unused color, then dropping the singleton requirement. The remaining implications and the separation are given by the Lean declarations in the tables below.
 
 ## Main results
 
@@ -35,16 +35,6 @@ For the next two tables, fix $`(M,\mathcal S)\models\mathsf{RCA}_0`$, where $`\m
 | $`\mathsf{HT}^{\le2}_{2}\Rightarrow\mathsf B\Sigma^{0}_{2}+\mathsf{SRT}^{2}_{2}`$. The bounding conclusion allows both number and set parameters. | `BoundedHindman.modelsBSigmaTwo_and_modelsSRTTwo_of_modelsHTTwo` |
 
 Dzhafarov, Jockusch, Solomon, and Westrick proved that $`\mathsf{HT}^{\le2}_{2}`$ implies $`\mathsf{SRT}^{2}_{2}`$ over $`\mathsf{RCA}_0+\mathsf B\Pi^{0}_{1}`$, where $`\mathsf B\Pi^{0}_{1}`$ is bounding for $`\Pi^{0}_{1}`$ formulas [DJSW17](#references). The implication formalized here holds over $`\mathsf{RCA}_0`$, removing the additional bounding assumption.
-
-### Three-color upper bound
-
-[ThreeColors.lean](Bounded_Hindman/ThreeColors.lean) proves the three-color theorem for arbitrary models of arithmetical comprehension. The input is a function on the model with coded graph and values below three. The proof uses the same `Homogeneous` predicate as the binary theorem. It requires neither apartness nor a condition on repeated summands.
-
-The proof compares two speeds of a one-sided shift:
-
-- [ColorSets](Bounded_Hindman/ColorSets.lean) stabilizes the possible colors for a finite list of positions. If an excluded color remains possible, an internal recursion constructs a solution.
-- [ReturnClass](Bounded_Hindman/ReturnClass.lean) and [EvenReturns](Bounded_Hindman/EvenReturns.lean) give simultaneous disagreements at times $`2t`$ and $`t`$. [ReturnTest](Bounded_Hindman/ReturnTest.lean) expresses indistinguishability by invariant tests without constructing a quotient inside the model.
-- [EqualSums](Bounded_Hindman/EqualSums.lean) synchronizes the four visiting-time sums. Instead of a real-valued invariant measure, [VisitLimits](Bounded_Hindman/VisitLimits.lean), [VisitSections](Bounded_Hindman/VisitSections.lean), and [VisitTransfer](Bounded_Hindman/VisitTransfer.lean) use internal counts and a common sequence of lengths. This keeps the argument valid for nonstandard bounds.
 
 ### Lean proofs of known results
 
@@ -224,7 +214,7 @@ To use the complete development, import the root module:
 import Bounded_Hindman
 ```
 
-The root module imports five entry points: the [lower-bound module](Bounded_Hindman/Reduction.lean), [bounding and stable Ramsey module](Bounded_Hindman/BoundingAndStableRamsey.lean), [binary upper bound](Bounded_Hindman/UpperBound.lean), [three-color upper bound](Bounded_Hindman/ThreeColors.lean), and [separation module](Bounded_Hindman/Separation.lean). More specific proof locations are:
+The root module imports five entry points: the [lower-bound module](Bounded_Hindman/Reduction.lean), [bounding and stable Ramsey module](Bounded_Hindman/BoundingAndStableRamsey.lean), upper bounds for [$`\mathsf{HT}^{\le2}_{2}`$](Bounded_Hindman/UpperBound.lean) and [$`\mathsf{HT}^{\le2}_{3}`$](Bounded_Hindman/ThreeColors.lean), and [separation module](Bounded_Hindman/Separation.lean). More specific proof locations are:
 
 | Result | Module |
 | --- | --- |
